@@ -1,0 +1,42 @@
+[
+  {
+    "query": "What details should I send when something breaks?",
+    "expected_id": "FAQ001"
+  },
+  {
+    "query": "Where can I see progress on my repair request?",
+    "expected_id": "FAQ006"
+  },
+  {
+    "query": "The electric cable insulation is damaged. What now?",
+    "expected_id": "FAQ011"
+  },
+  {
+    "query": "Where should old batteries be recycled?",
+    "expected_id": "FAQ019"
+  },
+  {
+    "query": "The pump says the tubing is blocked.",
+    "expected_id": "FAQ021"
+  },
+  {
+    "query": "ECG keeps disappearing from the monitor.",
+    "expected_id": "FAQ026"
+  },
+  {
+    "query": "A ventilator did not pass the pre-use test.",
+    "expected_id": "FAQ031"
+  },
+  {
+    "query": "How can I tell whether shock pads have expired?",
+    "expected_id": "FAQ037"
+  },
+  {
+    "query": "The kidney treatment machine is leaking fluid.",
+    "expected_id": "FAQ044"
+  },
+  {
+    "query": "May I include a patient name in a service request?",
+    "expected_id": "FAQ050"
+  }
+]

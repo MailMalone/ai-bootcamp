@@ -82,3 +82,16 @@ uv run ai-triage --evaluate
 The first command returns schema-validated JSON. The evaluation command scores the same 20 labeled complaints with prompts v1 and v2, saves each result in `day5/accuracy.csv`, and resumes from saved rows if interrupted. The overall score counts a case as correct only when all four output fields match the expected values.
 
 The Anthropic API key has not been provided, so live triage and the 20 sample evaluation have not been run. The accuracy sheet has blank predictions and scores until an API key is available.
+
+## Day 7 — FAQ vector search
+
+```sh
+uv sync
+uv run day7/embed.py
+uv run day7/search.py
+uv run day7/search.py "How do I track a repair?"
+```
+
+The first run downloads `intfloat/multilingual-e5-small` for CPU embeddings. Qdrant runs locally and persists vectors in the ignored `.retrieval/` folder. No API key is required. Run one retrieval command at a time because local Qdrant locks its storage directory.
+
+The 50 fictional FAQs have stable IDs and source labels. Ten questions were fixed before retrieval. The measured hit-rate@3 was **9/10 (90%)**. See `day7/results.csv` for the returned IDs. The repair-progress question missed FAQ006, showing a limitation on this paraphrase.
