@@ -1,0 +1,21 @@
+strategy,query,source,page,evidence,top3,hit
+fixed,Where is the IP-200 serial number registered?,pump.pdf,1,EQ-17,f83f9eb0ad231af8:fixed:1:0:0|f83f9eb0ad231af8:fixed:4:0:0|f83f9eb0ad231af8:fixed:2:0:1,True
+fixed,What does IP-200 E17 mean?,pump.pdf,2,line blockage,f83f9eb0ad231af8:fixed:2:0:0|f83f9eb0ad231af8:fixed:1:0:0|f83f9eb0ad231af8:fixed:4:0:0,True
+fixed,How often is IP-200 preventive maintenance scheduled?,pump.pdf,3,six months,f83f9eb0ad231af8:fixed:3:0:0|f83f9eb0ad231af8:fixed:1:0:0|f83f9eb0ad231af8:fixed:2:0:1,True
+fixed,Which form requests an IP-200 loan?,pump.pdf,4,LN-200,f83f9eb0ad231af8:fixed:4:0:0|f83f9eb0ad231af8:fixed:1:0:0|f83f9eb0ad231af8:fixed:3:0:1,True
+fixed,How long is the VT-500 warranty?,ventilator.pdf,1,18 months,2fcc6cc9253615e2:fixed:1:0:0|2fcc6cc9253615e2:fixed:3:0:0|2fcc6cc9253615e2:fixed:4:0:0,True
+fixed,What should be logged when the VT-500 startup test fails?,ventilator.pdf,2,ST-9,2fcc6cc9253615e2:fixed:2:0:0|2fcc6cc9253615e2:fixed:4:0:0|2fcc6cc9253615e2:fixed:1:0:0,True
+fixed,How do staff book VT-500 training?,ventilator.pdf,3,TR-51,2fcc6cc9253615e2:fixed:1:0:0|2fcc6cc9253615e2:fixed:3:0:0|2fcc6cc9253615e2:fixed:2:0:0,True
+fixed,Which checklist releases a serviced VT-500?,ventilator.pdf,4,RC-500,2fcc6cc9253615e2:fixed:4:0:0|2fcc6cc9253615e2:fixed:1:0:0|2fcc6cc9253615e2:fixed:2:0:0,True
+fixed,What is the response target for a critical fault?,service-policy.pdf,2,fifteen minute,a8d0d5055d91eb86:fixed:2:0:0|f83f9eb0ad231af8:fixed:2:0:1|a8d0d5055d91eb86:fixed:4:0:0,True
+fixed,When must an expensive repair quote be approved?,service-policy.pdf,4,5000,a8d0d5055d91eb86:fixed:4:0:0|a8d0d5055d91eb86:fixed:1:0:0|a8d0d5055d91eb86:fixed:1:0:1,True
+heading,Where is the IP-200 serial number registered?,pump.pdf,1,EQ-17,f83f9eb0ad231af8:heading:1:0:0|f83f9eb0ad231af8:heading:4:0:0|f83f9eb0ad231af8:heading:1:1:0,True
+heading,What does IP-200 E17 mean?,pump.pdf,2,line blockage,f83f9eb0ad231af8:heading:2:0:0|f83f9eb0ad231af8:heading:1:2:0|f83f9eb0ad231af8:heading:4:2:0,True
+heading,How often is IP-200 preventive maintenance scheduled?,pump.pdf,3,six months,f83f9eb0ad231af8:heading:3:1:0|f83f9eb0ad231af8:heading:1:1:0|f83f9eb0ad231af8:heading:4:1:0,True
+heading,Which form requests an IP-200 loan?,pump.pdf,4,LN-200,f83f9eb0ad231af8:heading:4:0:0|f83f9eb0ad231af8:heading:2:1:0|f83f9eb0ad231af8:heading:1:2:0,True
+heading,How long is the VT-500 warranty?,ventilator.pdf,1,18 months,2fcc6cc9253615e2:heading:1:1:0|2fcc6cc9253615e2:heading:3:1:0|2fcc6cc9253615e2:heading:4:1:0,True
+heading,What should be logged when the VT-500 startup test fails?,ventilator.pdf,2,ST-9,2fcc6cc9253615e2:heading:2:0:0|2fcc6cc9253615e2:heading:4:1:0|2fcc6cc9253615e2:heading:1:1:0,True
+heading,How do staff book VT-500 training?,ventilator.pdf,3,TR-51,2fcc6cc9253615e2:heading:3:2:0|2fcc6cc9253615e2:heading:1:0:0|2fcc6cc9253615e2:heading:1:2:0,True
+heading,Which checklist releases a serviced VT-500?,ventilator.pdf,4,RC-500,2fcc6cc9253615e2:heading:4:1:0|2fcc6cc9253615e2:heading:1:1:0|2fcc6cc9253615e2:heading:1:2:0,True
+heading,What is the response target for a critical fault?,service-policy.pdf,2,fifteen minute,a8d0d5055d91eb86:heading:2:0:0|f83f9eb0ad231af8:heading:2:2:0|f83f9eb0ad231af8:heading:2:3:0,True
+heading,When must an expensive repair quote be approved?,service-policy.pdf,4,5000,a8d0d5055d91eb86:heading:4:0:0|a8d0d5055d91eb86:heading:1:2:0|a8d0d5055d91eb86:heading:4:1:0,True

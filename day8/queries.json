@@ -1,0 +1,62 @@
+[
+  {
+    "query": "Where is the IP-200 serial number registered?",
+    "source": "pump.pdf",
+    "page": 1,
+    "evidence": "EQ-17"
+  },
+  {
+    "query": "What does IP-200 E17 mean?",
+    "source": "pump.pdf",
+    "page": 2,
+    "evidence": "line blockage"
+  },
+  {
+    "query": "How often is IP-200 preventive maintenance scheduled?",
+    "source": "pump.pdf",
+    "page": 3,
+    "evidence": "six months"
+  },
+  {
+    "query": "Which form requests an IP-200 loan?",
+    "source": "pump.pdf",
+    "page": 4,
+    "evidence": "LN-200"
+  },
+  {
+    "query": "How long is the VT-500 warranty?",
+    "source": "ventilator.pdf",
+    "page": 1,
+    "evidence": "18 months"
+  },
+  {
+    "query": "What should be logged when the VT-500 startup test fails?",
+    "source": "ventilator.pdf",
+    "page": 2,
+    "evidence": "ST-9"
+  },
+  {
+    "query": "How do staff book VT-500 training?",
+    "source": "ventilator.pdf",
+    "page": 3,
+    "evidence": "TR-51"
+  },
+  {
+    "query": "Which checklist releases a serviced VT-500?",
+    "source": "ventilator.pdf",
+    "page": 4,
+    "evidence": "RC-500"
+  },
+  {
+    "query": "What is the response target for a critical fault?",
+    "source": "service-policy.pdf",
+    "page": 2,
+    "evidence": "fifteen minute"
+  },
+  {
+    "query": "When must an expensive repair quote be approved?",
+    "source": "service-policy.pdf",
+    "page": 4,
+    "evidence": "5000"
+  }
+]
