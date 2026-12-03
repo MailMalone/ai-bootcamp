@@ -1,0 +1,302 @@
+[
+  {
+    "id": "FAQ001",
+    "question": "How do I report broken equipment?",
+    "answer": "Send the device model, asset ID, location and symptoms to the service desk.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ002",
+    "question": "What is an asset ID?",
+    "answer": "An asset ID is the unique label attached to each tracked piece of equipment.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ003",
+    "question": "When should a device be removed from service?",
+    "answer": "Remove equipment from service if it fails its safety check or shows damage.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ004",
+    "question": "How do I request a loan device?",
+    "answer": "Ask the service desk for a loan device and include the required equipment type.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ005",
+    "question": "Who handles equipment warranties?",
+    "answer": "The procurement team checks warranty coverage with the vendor.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ006",
+    "question": "How can I track a service ticket?",
+    "answer": "Use the ticket number in the service portal to see updates and assignment.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ007",
+    "question": "What information belongs in a maintenance log?",
+    "answer": "Record the asset ID, service date, work done, technician and next due date.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ008",
+    "question": "What does preventive maintenance mean?",
+    "answer": "Preventive maintenance is planned inspection and servicing before a breakdown.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ009",
+    "question": "Who can authorize repairs?",
+    "answer": "The biomedical engineering lead approves equipment repairs.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ010",
+    "question": "How do I cancel a duplicate ticket?",
+    "answer": "Link the duplicate to the original ticket and ask the service desk to close it.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ011",
+    "question": "What should I do with a frayed power cord?",
+    "answer": "Disconnect the device safely and send it for cable replacement.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ012",
+    "question": "Can I use an unapproved extension cable?",
+    "answer": "Use only power connections approved for the equipment and location.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ013",
+    "question": "What happens during a power failure?",
+    "answer": "Follow the local backup power plan and check which devices are on emergency power.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ014",
+    "question": "How do I report a burning smell?",
+    "answer": "Stop using the device, isolate it safely and report the smell immediately.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ015",
+    "question": "How should equipment batteries be stored?",
+    "answer": "Store batteries according to the manufacturer temperature and charge instructions.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ016",
+    "question": "How do I clean a patient monitor?",
+    "answer": "Use the manufacturer approved cleaner and keep liquid away from connectors.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ017",
+    "question": "Can I spray disinfectant into a device?",
+    "answer": "Apply approved cleaner to a cloth and avoid spraying openings or connectors.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ018",
+    "question": "How do I clean reusable accessories?",
+    "answer": "Follow the accessory cleaning instructions and local infection control policy.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ019",
+    "question": "Where do I dispose of a used battery?",
+    "answer": "Place used batteries in the designated battery recycling container.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ020",
+    "question": "How do I report contamination?",
+    "answer": "Label and isolate the device, then contact infection control before servicing.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ021",
+    "question": "Why does an infusion pump show an occlusion alarm?",
+    "answer": "An occlusion alarm can indicate a blocked line. Ask clinical staff to check the line and patient.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ022",
+    "question": "What if an infusion pump screen is cracked?",
+    "answer": "Move care to an approved backup and remove the damaged pump from service.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ023",
+    "question": "When should an infusion pump be calibrated?",
+    "answer": "Follow the manufacturer calibration schedule and the biomedical maintenance plan.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ024",
+    "question": "How do I request an infusion pump spare?",
+    "answer": "Contact the equipment store with the pump type and ward location.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ025",
+    "question": "What should I record about a pump alarm?",
+    "answer": "Record the alarm code, time, operating conditions and asset ID.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ026",
+    "question": "Why does the monitor lose ECG readings?",
+    "answer": "Check the leads and electrodes using the clinical procedure and report persistent signal loss.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ027",
+    "question": "How do I replace a monitor sensor?",
+    "answer": "Use a compatible approved sensor and verify readings with the clinical team.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ028",
+    "question": "What if the monitor battery runs low?",
+    "answer": "Connect it to approved power and arrange a battery check if it drains quickly.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ029",
+    "question": "How do I report intermittent monitor readings?",
+    "answer": "Record the times, affected channels and asset ID for biomedical inspection.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ030",
+    "question": "Can I silence a monitor alarm permanently?",
+    "answer": "Alarm settings must follow clinical policy and patient needs.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ031",
+    "question": "What if a ventilator fails its startup check?",
+    "answer": "Keep it out of use and contact biomedical support for a checked replacement.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ032",
+    "question": "How do I report a ventilator pressure alarm?",
+    "answer": "Alert the clinical team and record the exact alarm and operating conditions.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ033",
+    "question": "Where is the ventilator maintenance schedule?",
+    "answer": "Find the schedule in the device manual and the maintenance portal.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ034",
+    "question": "Who can change ventilator settings?",
+    "answer": "Only authorized clinical staff should change patient ventilation settings.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ035",
+    "question": "How do I request a ventilator safety check?",
+    "answer": "Send the asset ID and location to biomedical engineering.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ036",
+    "question": "What if a defibrillator self-test fails?",
+    "answer": "Mark it unavailable, arrange a checked replacement and contact biomedical support.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ037",
+    "question": "How do I check defibrillator pad expiry?",
+    "answer": "Read the expiry date on the sealed pad package and replace expired stock.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ038",
+    "question": "What belongs on an emergency trolley checklist?",
+    "answer": "Check required equipment, battery charge, sealed accessories and documented readiness.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ039",
+    "question": "Who replaces a defibrillator battery?",
+    "answer": "An authorized technician replaces it using the approved battery type.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ040",
+    "question": "How do I report missing emergency accessories?",
+    "answer": "Notify the ward lead and equipment store so the trolley can be restocked.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ041",
+    "question": "What if an oxygen concentrator filter is dirty?",
+    "answer": "Follow the manufacturer filter cleaning or replacement instructions.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ042",
+    "question": "How do I report low oxygen output?",
+    "answer": "Alert clinical staff, use an approved alternative as directed and contact biomedical support.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ043",
+    "question": "Why is a suction pump noisy?",
+    "answer": "Noise can indicate a fault. Request an inspection and use an approved spare if needed.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ044",
+    "question": "What if a dialysis machine leaks?",
+    "answer": "Alert clinical staff and keep the machine out of service pending inspection.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ045",
+    "question": "What if an anesthesia machine dial is damaged?",
+    "answer": "Remove it from service and request an approved replacement before use.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ046",
+    "question": "How do I book imaging equipment service?",
+    "answer": "Arrange downtime with the imaging team and submit a service request.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ047",
+    "question": "What if the scanner starts slowly?",
+    "answer": "Record startup delays and error messages and schedule a service inspection.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ048",
+    "question": "How do I escalate an overdue repair?",
+    "answer": "Contact the service desk with the ticket number and operational impact.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ049",
+    "question": "Where do I find user training?",
+    "answer": "Ask the equipment training coordinator for an approved course for your device.",
+    "source": "Equipment Support FAQ"
+  },
+  {
+    "id": "FAQ050",
+    "question": "Can real patient details go in a support ticket?",
+    "answer": "Use the minimum information required and follow hospital privacy policy.",
+    "source": "Equipment Support FAQ"
+  }
+]

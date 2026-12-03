@@ -13,3 +13,6 @@ wheels/
 .env
 # Local chat usage log
 /cost_log.csv
+
+# Local vector database and model caches
+/.retrieval/

@@ -1,0 +1,11 @@
+query,expected_id,top3,hit
+What details should I send when something breaks?,FAQ001,FAQ001|FAQ040|FAQ048,True
+Where can I see progress on my repair request?,FAQ006,FAQ048|FAQ009|FAQ001,False
+The electric cable insulation is damaged. What now?,FAQ011,FAQ011|FAQ045|FAQ012,True
+Where should old batteries be recycled?,FAQ019,FAQ019|FAQ015|FAQ028,True
+The pump says the tubing is blocked.,FAQ021,FAQ022|FAQ043|FAQ021,True
+ECG keeps disappearing from the monitor.,FAQ026,FAQ026|FAQ040|FAQ036,True
+A ventilator did not pass the pre-use test.,FAQ031,FAQ031|FAQ036|FAQ035,True
+How can I tell whether shock pads have expired?,FAQ037,FAQ037|FAQ040|FAQ045,True
+The kidney treatment machine is leaking fluid.,FAQ044,FAQ044|FAQ036|FAQ009,True
+May I include a patient name in a service request?,FAQ050,FAQ050|FAQ035|FAQ024,True
