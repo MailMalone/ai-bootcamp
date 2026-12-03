@@ -95,3 +95,16 @@ uv run day7/search.py "How do I track a repair?"
 The first run downloads `intfloat/multilingual-e5-small` for CPU embeddings. Qdrant runs locally and persists vectors in the ignored `.retrieval/` folder. No API key is required. Run one retrieval command at a time because local Qdrant locks its storage directory.
 
 The 50 fictional FAQs have stable IDs and source labels. Ten questions were fixed before retrieval. The measured hit-rate@3 was **9/10 (90%)**. See `day7/results.csv` for the returned IDs. The repair-progress question missed FAQ006, showing a limitation on this paraphrase.
+
+## Day 8 — PDF ingestion and chunking
+
+```sh
+uv sync
+uv run -m ai_bootcamp.ingest --strategy fixed
+uv run -m ai_bootcamp.ingest --strategy heading
+uv run day8/compare.py
+```
+
+The three PDFs in `day8/documents/` are original fictional training fixtures with four pages each. Their equipment codes, procedures and policy numbers are invented for retrieval practice. They include headings and tables. They are not clinical or manufacturer guidance.
+
+Each chunk carries a stable ID, document hash, source filename, page, section and strategy. Text-only ingestion raises an error on pages that need OCR. The two collections use the same local embedding model. See `day8/comparison.md` and `day8/results.csv` for measured results. Generated chunks and Qdrant collections stay in `.retrieval/` and can be rebuilt using the commands above.
