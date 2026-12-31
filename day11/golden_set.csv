@@ -1,0 +1,31 @@
+id,question,expected_answer,source,page,chunk_id
+G01,Which form records the IP-200 serial number?,form EQ-17,pump.pdf,1,f83f9eb0ad231af8:heading:1:0:0
+G02,How long does the IP-200 warranty last?,24 months,pump.pdf,1,f83f9eb0ad231af8:heading:1:1:0
+G03,How should the IP-200 be transported?,padded case,pump.pdf,1,f83f9eb0ad231af8:heading:1:2:0
+G04,What does IP-200 E17 indicate?,line blockage warning,pump.pdf,2,f83f9eb0ad231af8:heading:2:0:0
+G05,What does IP-200 B04 indicate?,battery needs a technician check,pump.pdf,2,f83f9eb0ad231af8:heading:2:1:0
+G06,Which fault code records a blank IP-200 display?,DISP-2,pump.pdf,2,f83f9eb0ad231af8:heading:2:2:0
+G07,Which form records exterior cleaning of the IP-200?,CL-8,pump.pdf,3,f83f9eb0ad231af8:heading:3:0:0
+G08,What is the IP-200 preventive maintenance interval?,six months,pump.pdf,3,f83f9eb0ad231af8:heading:3:1:0
+G09,Which form records IP-200 calibration?,CAL-12,pump.pdf,3,f83f9eb0ad231af8:heading:3:2:0
+G10,How do I request an IP-200 loan?,LN-200,pump.pdf,4,f83f9eb0ad231af8:heading:4:0:0
+G11,Which release checklist does the IP-200 need after service?,RC-200,pump.pdf,4,f83f9eb0ad231af8:heading:4:1:0
+G12,What is the IP-200 pole clamp part number?,PC-22,pump.pdf,4,f83f9eb0ad231af8:heading:4:2:0
+G13,What information is required when submitting an equipment ticket?,"asset ID, device model, location and observed symptoms",service-policy.pdf,1,a8d0d5055d91eb86:heading:1:0:0
+G14,How do I link a duplicate equipment ticket?,DUP-1,service-policy.pdf,1,a8d0d5055d91eb86:heading:1:1:0
+G15,When should a repair without an update be escalated?,48 hours,service-policy.pdf,1,a8d0d5055d91eb86:heading:1:2:0
+G16,What is the critical equipment acknowledgment target?,fifteen minute,service-policy.pdf,2,a8d0d5055d91eb86:heading:2:0:0
+G17,What is the routine equipment acknowledgment target?,two working day,service-policy.pdf,2,a8d0d5055d91eb86:heading:2:1:0
+G18,What is the after-hours equipment incident contact code?,DUTY-24,service-policy.pdf,2,a8d0d5055d91eb86:heading:2:2:0
+G19,When are outstanding equipment loans reconciled?,every Friday,service-policy.pdf,3,a8d0d5055d91eb86:heading:3:0:0
+G20,Should a patient chart be attached to an equipment ticket?,Do not attach patient charts,service-policy.pdf,3,a8d0d5055d91eb86:heading:3:1:0
+G21,Which cleaning status label is needed before technical handover?,CLEAN-1,service-policy.pdf,3,a8d0d5055d91eb86:heading:3:2:0
+G22,Who approves a repair quote above 5000 currency units?,biomedical lead,service-policy.pdf,4,a8d0d5055d91eb86:heading:4:0:0
+G23,When should a recurring fault reopen the same ticket?,seven days,service-policy.pdf,4,a8d0d5055d91eb86:heading:4:1:0
+G24,Which form records used equipment battery disposal?,BAT-6,service-policy.pdf,4,a8d0d5055d91eb86:heading:4:2:0
+G25,What form is in the VT-500 acceptance pack?,EQ-51,ventilator.pdf,1,2fcc6cc9253615e2:heading:1:0:0
+G26,What is the VT-500 warranty length?,18 months,ventilator.pdf,1,2fcc6cc9253615e2:heading:1:1:0
+G27,Which form is used for VT-500 relocation?,MV-5,ventilator.pdf,1,2fcc6cc9253615e2:heading:1:2:0
+G28,How is a failed VT-500 startup self-test recorded?,ST-9,ventilator.pdf,2,2fcc6cc9253615e2:heading:2:0:0
+G29,What does the VT-500 P21 code identify?,pressure alarm,ventilator.pdf,2,2fcc6cc9253615e2:heading:2:1:0
+G30,Which service group receives VT-500 PM-7 faults?,electrical service group,ventilator.pdf,2,2fcc6cc9253615e2:heading:2:2:0
