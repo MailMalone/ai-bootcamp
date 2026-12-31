@@ -1,0 +1,10 @@
+{
+  "file": "invoice-13.pdf",
+  "method": "auto",
+  "invoice": null,
+  "confidence": 0.0,
+  "status": "needs_approval",
+  "issues": [
+    "ocr_unavailable"
+  ]
+}

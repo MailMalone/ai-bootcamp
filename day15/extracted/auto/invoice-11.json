@@ -1,0 +1,29 @@
+{
+  "file": "invoice-11.pdf",
+  "method": "pdf-text",
+  "invoice": {
+    "invoice_id": "INV-2026-011",
+    "invoice_date": "2026-12-11",
+    "supplier_name": "Equipment Supplies 11",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1187.50",
+        "line_total": "2375.00"
+      }
+    ],
+    "taxable_value": "2375.00",
+    "gst_rate": "18",
+    "cgst": "213.75",
+    "sgst": "213.75",
+    "igst": "0.00",
+    "grand_total": "2802.50"
+  },
+  "confidence": 1.0,
+  "status": "validated",
+  "issues": []
+}
