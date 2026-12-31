@@ -53,7 +53,7 @@ class Retriever:
         if mode == 'hybrid':
             return candidates[:5]
         scores = reranker().predict([(query, row['text']) for row in candidates], show_progress_bar=False)
-        return [row for _, row in sorted(zip(scores, candidates), key=lambda pair: (-float(pair[0]), pair[1]['id']))][:5]
+        return [{**row, 'rerank_score': float(score)} for score, row in sorted(zip(scores, candidates), key=lambda pair: (-float(pair[0]), pair[1]['id']))][:5]
 
 
 def benchmark() -> None:
@@ -85,7 +85,7 @@ def benchmark() -> None:
         pool = retriever.hybrid(case['query'], dense)
         ranked = retriever.retrieve(case['query'])
         rank = next((i for i, row in enumerate(ranked, 1) if hit(case, [row])), None)
-        diagnostics.append(f"- {case['query']} — expected evidence {'present' if hit(case, pool) else 'absent'} in the fused top 20, final rank {rank or 'outside top 5'}.")
+        diagnostics.append(f"- {case['query']} â€” expected evidence {'present' if hit(case, pool) else 'absent'} in the fused top 20, final rank {rank or 'outside top 5'}.")
 
     write_results(ROOT / 'day9' / 'results.csv', results)
     report = [
@@ -112,7 +112,7 @@ def main() -> None:
         benchmark()
         return
     for row in Retriever().retrieve(args.query, args.mode):
-        print(f"{row['source']} page {row['page']} — {row['section']}\n{row['text']}\n")
+        print(f"{row['source']} page {row['page']} â€” {row['section']}\n{row['text']}\n")
 
 
 if __name__ == '__main__':
