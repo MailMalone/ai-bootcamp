@@ -108,3 +108,17 @@ uv run day8/compare.py
 The three PDFs in `day8/documents/` are original fictional training fixtures with four pages each. Their equipment codes, procedures and policy numbers are invented for retrieval practice. They include headings and tables. They are not clinical or manufacturer guidance.
 
 Each chunk carries a stable ID, document hash, source filename, page, section and strategy. Text-only ingestion raises an error on pages that need OCR. The two collections use the same local embedding model. See `day8/comparison.md` and `day8/results.csv` for measured results. Generated chunks and Qdrant collections stay in `.retrieval/` and can be rebuilt using the commands above.
+
+## Day 9 — Hybrid retrieval and reranking
+
+Build the Day 8 heading index first, then run:
+
+```sh
+uv sync
+uv run -m ai_bootcamp.hybrid
+uv run -m ai_bootcamp.hybrid "IP-200 E17 alarm என்றால் என்ன?" --mode rerank
+```
+
+The benchmark compares dense retrieval, BM25 plus dense RRF, and a cross-encoder reranking the fused top 20 down to five. It reuses the same stored chunks and ten fixed Tamil/English queries. See `day9/benchmark.md` for hit rates, latency and candidate inspection, and `day9/results.csv` for each query. All three methods scored 10/10 at both cutoffs on these fictional fixtures. The Tamil wording still needs review by a fluent speaker.
+
+The days build in order. Day 8 uses the Day 7 embedding and storage code, and Day 9 uses the Day 8 heading collection. The first run downloads the local embedding and reranking models, so it needs internet access and disk space for their caches.

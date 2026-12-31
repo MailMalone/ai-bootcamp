@@ -1,0 +1,62 @@
+[
+  {
+    "query": "IP-200 E17 alarm என்றால் என்ன?",
+    "source": "pump.pdf",
+    "page": 2,
+    "evidence": "line blockage"
+  },
+  {
+    "query": "VT-500 warranty எத்தனை மாதங்கள்?",
+    "source": "ventilator.pdf",
+    "page": 1,
+    "evidence": "18 months"
+  },
+  {
+    "query": "IP-200 maintenance எத்தனை மாதங்களுக்கு ஒருமுறை?",
+    "source": "pump.pdf",
+    "page": 3,
+    "evidence": "six months"
+  },
+  {
+    "query": "VT-500 self-test fail ஆனால் எந்த code பதிவு செய்ய வேண்டும்?",
+    "source": "ventilator.pdf",
+    "page": 2,
+    "evidence": "ST-9"
+  },
+  {
+    "query": "அவசர equipment fault response time என்ன?",
+    "source": "service-policy.pdf",
+    "page": 2,
+    "evidence": "fifteen minute"
+  },
+  {
+    "query": "What form requests an IP-200 loan?",
+    "source": "pump.pdf",
+    "page": 4,
+    "evidence": "LN-200"
+  },
+  {
+    "query": "VT-500 training booking form?",
+    "source": "ventilator.pdf",
+    "page": 3,
+    "evidence": "TR-51"
+  },
+  {
+    "query": "IP-200 serial number registration form?",
+    "source": "pump.pdf",
+    "page": 1,
+    "evidence": "EQ-17"
+  },
+  {
+    "query": "VT-500 release checklist பெயர் என்ன?",
+    "source": "ventilator.pdf",
+    "page": 4,
+    "evidence": "RC-500"
+  },
+  {
+    "query": "5000 க்கு மேல் repair செலவை யார் approve செய்ய வேண்டும்?",
+    "source": "service-policy.pdf",
+    "page": 4,
+    "evidence": "biomedical lead"
+  }
+]
