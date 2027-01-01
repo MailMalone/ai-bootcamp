@@ -1,0 +1,241 @@
+file,field,expected,actual,correct
+invoice-01.pdf,invoice_id,INV-2026-001,INV-2026-001,True
+invoice-01.pdf,invoice_date,2026-12-01,2026-12-01,True
+invoice-01.pdf,supplier_name,Equipment Supplies 01,Equipment Supplies 01,True
+invoice-01.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-01.pdf,supplier_state,29,29,True
+invoice-01.pdf,place_of_supply,29,29,True
+invoice-01.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-01.pdf,items.0.quantity,2,2,True
+invoice-01.pdf,items.0.unit_price,562.50,562.50,True
+invoice-01.pdf,items.0.line_total,1125.00,1125.00,True
+invoice-01.pdf,taxable_value,1125.00,1125.00,True
+invoice-01.pdf,gst_rate,12,12,True
+invoice-01.pdf,cgst,67.50,67.50,True
+invoice-01.pdf,sgst,67.50,67.50,True
+invoice-01.pdf,igst,0.00,0.00,True
+invoice-01.pdf,grand_total,1260.00,1260.00,True
+invoice-02.pdf,invoice_id,INV-2026-002,INV-2026-002,True
+invoice-02.pdf,invoice_date,2026-12-02,2026-12-02,True
+invoice-02.pdf,supplier_name,Equipment Supplies 02,Equipment Supplies 02,True
+invoice-02.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-02.pdf,supplier_state,29,29,True
+invoice-02.pdf,place_of_supply,33,33,True
+invoice-02.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-02.pdf,items.0.quantity,2,2,True
+invoice-02.pdf,items.0.unit_price,625.00,625.00,True
+invoice-02.pdf,items.0.line_total,1250.00,1250.00,True
+invoice-02.pdf,taxable_value,1250.00,1250.00,True
+invoice-02.pdf,gst_rate,18,18,True
+invoice-02.pdf,cgst,0.00,0.00,True
+invoice-02.pdf,sgst,0.00,0.00,True
+invoice-02.pdf,igst,225.00,225.00,True
+invoice-02.pdf,grand_total,1475.00,1475.00,True
+invoice-03.pdf,invoice_id,INV-2026-003,INV-2026-003,True
+invoice-03.pdf,invoice_date,2026-12-03,2026-12-03,True
+invoice-03.pdf,supplier_name,Equipment Supplies 03,Equipment Supplies 03,True
+invoice-03.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-03.pdf,supplier_state,29,29,True
+invoice-03.pdf,place_of_supply,29,29,True
+invoice-03.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-03.pdf,items.0.quantity,2,2,True
+invoice-03.pdf,items.0.unit_price,687.50,687.50,True
+invoice-03.pdf,items.0.line_total,1375.00,1375.00,True
+invoice-03.pdf,taxable_value,1375.00,1375.00,True
+invoice-03.pdf,gst_rate,5,5,True
+invoice-03.pdf,cgst,34.38,34.38,True
+invoice-03.pdf,sgst,34.38,34.38,True
+invoice-03.pdf,igst,0.00,0.00,True
+invoice-03.pdf,grand_total,1443.76,1443.76,True
+invoice-04.pdf,invoice_id,INV-2026-004,INV-2026-004,True
+invoice-04.pdf,invoice_date,2026-12-04,2026-12-04,True
+invoice-04.pdf,supplier_name,Equipment Supplies 04,Equipment Supplies 04,True
+invoice-04.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-04.pdf,supplier_state,29,29,True
+invoice-04.pdf,place_of_supply,33,33,True
+invoice-04.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-04.pdf,items.0.quantity,2,2,True
+invoice-04.pdf,items.0.unit_price,750.00,750.00,True
+invoice-04.pdf,items.0.line_total,1500.00,1500.00,True
+invoice-04.pdf,taxable_value,1500.00,1500.00,True
+invoice-04.pdf,gst_rate,12,12,True
+invoice-04.pdf,cgst,0.00,0.00,True
+invoice-04.pdf,sgst,0.00,0.00,True
+invoice-04.pdf,igst,180.00,180.00,True
+invoice-04.pdf,grand_total,1680.00,1680.00,True
+invoice-05.pdf,invoice_id,INV-2026-005,INV-2026-005,True
+invoice-05.pdf,invoice_date,2026-12-05,2026-12-05,True
+invoice-05.pdf,supplier_name,Equipment Supplies 05,Equipment Supplies 05,True
+invoice-05.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-05.pdf,supplier_state,29,29,True
+invoice-05.pdf,place_of_supply,29,29,True
+invoice-05.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-05.pdf,items.0.quantity,2,2,True
+invoice-05.pdf,items.0.unit_price,812.50,812.50,True
+invoice-05.pdf,items.0.line_total,1625.00,1625.00,True
+invoice-05.pdf,taxable_value,1625.00,1625.00,True
+invoice-05.pdf,gst_rate,18,18,True
+invoice-05.pdf,cgst,146.25,146.25,True
+invoice-05.pdf,sgst,146.25,146.25,True
+invoice-05.pdf,igst,0.00,0.00,True
+invoice-05.pdf,grand_total,1917.50,1917.50,True
+invoice-06.pdf,invoice_id,INV-2026-006,INV-2026-006,True
+invoice-06.pdf,invoice_date,2026-12-06,2026-12-06,True
+invoice-06.pdf,supplier_name,Equipment Supplies 06,Equipment Supplies 06,True
+invoice-06.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-06.pdf,supplier_state,29,29,True
+invoice-06.pdf,place_of_supply,33,33,True
+invoice-06.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-06.pdf,items.0.quantity,2,2,True
+invoice-06.pdf,items.0.unit_price,875.00,875.00,True
+invoice-06.pdf,items.0.line_total,1750.00,1750.00,True
+invoice-06.pdf,taxable_value,1750.00,1750.00,True
+invoice-06.pdf,gst_rate,5,5,True
+invoice-06.pdf,cgst,0.00,0.00,True
+invoice-06.pdf,sgst,0.00,0.00,True
+invoice-06.pdf,igst,87.50,87.50,True
+invoice-06.pdf,grand_total,1837.50,1837.50,True
+invoice-07.pdf,invoice_id,INV-2026-007,INV-2026-007,True
+invoice-07.pdf,invoice_date,2026-12-07,2026-12-07,True
+invoice-07.pdf,supplier_name,Equipment Supplies 07,Equipment Supplies 07,True
+invoice-07.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-07.pdf,supplier_state,29,29,True
+invoice-07.pdf,place_of_supply,29,29,True
+invoice-07.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-07.pdf,items.0.quantity,2,2,True
+invoice-07.pdf,items.0.unit_price,937.50,937.50,True
+invoice-07.pdf,items.0.line_total,1875.00,1875.00,True
+invoice-07.pdf,taxable_value,1875.00,1875.00,True
+invoice-07.pdf,gst_rate,12,12,True
+invoice-07.pdf,cgst,112.50,112.50,True
+invoice-07.pdf,sgst,112.50,112.50,True
+invoice-07.pdf,igst,0.00,0.00,True
+invoice-07.pdf,grand_total,2100.00,2100.00,True
+invoice-08.pdf,invoice_id,INV-2026-008,INV-2026-008,True
+invoice-08.pdf,invoice_date,2026-12-08,2026-12-08,True
+invoice-08.pdf,supplier_name,Equipment Supplies 08,Equipment Supplies 08,True
+invoice-08.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-08.pdf,supplier_state,29,29,True
+invoice-08.pdf,place_of_supply,33,33,True
+invoice-08.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-08.pdf,items.0.quantity,2,2,True
+invoice-08.pdf,items.0.unit_price,1000.00,1000.00,True
+invoice-08.pdf,items.0.line_total,2000.00,2000.00,True
+invoice-08.pdf,taxable_value,2000.00,2000.00,True
+invoice-08.pdf,gst_rate,18,18,True
+invoice-08.pdf,cgst,0.00,0.00,True
+invoice-08.pdf,sgst,0.00,0.00,True
+invoice-08.pdf,igst,360.00,360.00,True
+invoice-08.pdf,grand_total,2360.00,2360.00,True
+invoice-09.pdf,invoice_id,INV-2026-009,INV-2026-009,True
+invoice-09.pdf,invoice_date,2026-12-09,2026-12-09,True
+invoice-09.pdf,supplier_name,Equipment Supplies 09,Equipment Supplies 09,True
+invoice-09.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-09.pdf,supplier_state,29,29,True
+invoice-09.pdf,place_of_supply,29,29,True
+invoice-09.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-09.pdf,items.0.quantity,2,2,True
+invoice-09.pdf,items.0.unit_price,1062.50,1062.50,True
+invoice-09.pdf,items.0.line_total,2125.00,2125.00,True
+invoice-09.pdf,taxable_value,2125.00,2125.00,True
+invoice-09.pdf,gst_rate,5,5,True
+invoice-09.pdf,cgst,53.13,53.13,True
+invoice-09.pdf,sgst,53.13,53.13,True
+invoice-09.pdf,igst,0.00,0.00,True
+invoice-09.pdf,grand_total,2231.26,2231.26,True
+invoice-10.pdf,invoice_id,INV-2026-010,INV-2026-010,True
+invoice-10.pdf,invoice_date,2026-12-10,2026-12-10,True
+invoice-10.pdf,supplier_name,Equipment Supplies 10,Equipment Supplies 10,True
+invoice-10.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-10.pdf,supplier_state,29,29,True
+invoice-10.pdf,place_of_supply,33,33,True
+invoice-10.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-10.pdf,items.0.quantity,2,2,True
+invoice-10.pdf,items.0.unit_price,1125.00,1125.00,True
+invoice-10.pdf,items.0.line_total,2250.00,2250.00,True
+invoice-10.pdf,taxable_value,2250.00,2250.00,True
+invoice-10.pdf,gst_rate,12,12,True
+invoice-10.pdf,cgst,0.00,0.00,True
+invoice-10.pdf,sgst,0.00,0.00,True
+invoice-10.pdf,igst,270.00,270.00,True
+invoice-10.pdf,grand_total,2520.00,2520.00,True
+invoice-11.pdf,invoice_id,INV-2026-011,INV-2026-011,True
+invoice-11.pdf,invoice_date,2026-12-11,2026-12-11,True
+invoice-11.pdf,supplier_name,Equipment Supplies 11,Equipment Supplies 11,True
+invoice-11.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-11.pdf,supplier_state,29,29,True
+invoice-11.pdf,place_of_supply,29,29,True
+invoice-11.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-11.pdf,items.0.quantity,2,2,True
+invoice-11.pdf,items.0.unit_price,1187.50,1187.50,True
+invoice-11.pdf,items.0.line_total,2375.00,2375.00,True
+invoice-11.pdf,taxable_value,2375.00,2375.00,True
+invoice-11.pdf,gst_rate,18,18,True
+invoice-11.pdf,cgst,213.75,213.75,True
+invoice-11.pdf,sgst,213.75,213.75,True
+invoice-11.pdf,igst,0.00,0.00,True
+invoice-11.pdf,grand_total,2802.50,2802.50,True
+invoice-12.pdf,invoice_id,INV-2026-012,INV-2026-012,True
+invoice-12.pdf,invoice_date,2026-12-12,2026-12-12,True
+invoice-12.pdf,supplier_name,Equipment Supplies 12,Equipment Supplies 12,True
+invoice-12.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-12.pdf,supplier_state,29,29,True
+invoice-12.pdf,place_of_supply,33,33,True
+invoice-12.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-12.pdf,items.0.quantity,2,2,True
+invoice-12.pdf,items.0.unit_price,1250.00,1250.00,True
+invoice-12.pdf,items.0.line_total,2500.00,2500.00,True
+invoice-12.pdf,taxable_value,2500.00,2500.00,True
+invoice-12.pdf,gst_rate,5,5,True
+invoice-12.pdf,cgst,0.00,0.00,True
+invoice-12.pdf,sgst,0.00,0.00,True
+invoice-12.pdf,igst,125.00,125.00,True
+invoice-12.pdf,grand_total,2625.00,2625.00,True
+invoice-13.pdf,invoice_id,INV-2026-013,,False
+invoice-13.pdf,invoice_date,2026-12-13,,False
+invoice-13.pdf,supplier_name,Equipment Supplies 13,,False
+invoice-13.pdf,supplier_gstin,29ABCDE1234F1Z5,,False
+invoice-13.pdf,supplier_state,29,,False
+invoice-13.pdf,place_of_supply,29,,False
+invoice-13.pdf,items.0.description,Equipment service kit,,False
+invoice-13.pdf,items.0.quantity,2,,False
+invoice-13.pdf,items.0.unit_price,1312.50,,False
+invoice-13.pdf,items.0.line_total,2625.00,,False
+invoice-13.pdf,taxable_value,2625.00,,False
+invoice-13.pdf,gst_rate,12,,False
+invoice-13.pdf,cgst,157.50,,False
+invoice-13.pdf,sgst,157.50,,False
+invoice-13.pdf,igst,0.00,,False
+invoice-13.pdf,grand_total,2940.00,,False
+invoice-14.pdf,invoice_id,INV-2026-014,INV-2026-014,True
+invoice-14.pdf,invoice_date,2026-12-14,2026-12-14,True
+invoice-14.pdf,supplier_name,Equipment Supplies 14,Equipment Supplies 14,True
+invoice-14.pdf,supplier_gstin,29ABCDE1234F1Z5,29ABCDE1234F1Z5,True
+invoice-14.pdf,supplier_state,29,29,True
+invoice-14.pdf,place_of_supply,33,33,True
+invoice-14.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-14.pdf,items.0.quantity,2,2,True
+invoice-14.pdf,items.0.unit_price,1375.00,1375.00,True
+invoice-14.pdf,items.0.line_total,2750.00,2750.00,True
+invoice-14.pdf,taxable_value,2750.00,2750.00,True
+invoice-14.pdf,gst_rate,18,18,True
+invoice-14.pdf,cgst,0.00,0.00,True
+invoice-14.pdf,sgst,0.00,0.00,True
+invoice-14.pdf,igst,495.00,495.00,True
+invoice-14.pdf,grand_total,3252.00,3252.00,True
+invoice-15.pdf,invoice_id,INV-2026-015,INV-2026-015,True
+invoice-15.pdf,invoice_date,2026-12-15,2026-12-15,True
+invoice-15.pdf,supplier_name,Equipment Supplies 15,Equipment Supplies 15,True
+invoice-15.pdf,supplier_gstin,,,True
+invoice-15.pdf,supplier_state,29,29,True
+invoice-15.pdf,place_of_supply,29,29,True
+invoice-15.pdf,items.0.description,Equipment service kit,Equipment service kit,True
+invoice-15.pdf,items.0.quantity,2,2,True
+invoice-15.pdf,items.0.unit_price,1437.50,1437.50,True
+invoice-15.pdf,items.0.line_total,2875.00,2875.00,True
+invoice-15.pdf,taxable_value,2875.00,2875.00,True
+invoice-15.pdf,gst_rate,5,5,True
+invoice-15.pdf,cgst,71.88,71.88,True
+invoice-15.pdf,sgst,71.88,71.88,True
+invoice-15.pdf,igst,0.00,0.00,True
+invoice-15.pdf,grand_total,3018.76,3018.76,True

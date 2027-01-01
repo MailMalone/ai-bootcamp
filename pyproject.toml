@@ -38,6 +38,9 @@ agent = [
     "langchain-anthropic>=1.9.3",
     "langgraph>=1.3.6",
 ]
+invoices = [
+    "reportlab>=5.2.0",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.0,<0.14.0"]

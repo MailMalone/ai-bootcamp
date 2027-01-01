@@ -1,0 +1,9 @@
+{
+  "engine": "auto",
+  "invoices": 15,
+  "validated": 12,
+  "queued": 3,
+  "correct_fields": 224,
+  "total_fields": 240,
+  "field_accuracy": 0.9333333333333333
+}

@@ -1,0 +1,332 @@
+{
+  "invoice-01.pdf": {
+    "invoice_id": "INV-2026-001",
+    "invoice_date": "2026-12-01",
+    "supplier_name": "Equipment Supplies 01",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "562.50",
+        "line_total": "1125.00"
+      }
+    ],
+    "taxable_value": "1125.00",
+    "gst_rate": "12",
+    "cgst": "67.50",
+    "sgst": "67.50",
+    "igst": "0.00",
+    "grand_total": "1260.00"
+  },
+  "invoice-02.pdf": {
+    "invoice_id": "INV-2026-002",
+    "invoice_date": "2026-12-02",
+    "supplier_name": "Equipment Supplies 02",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "33",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "625.00",
+        "line_total": "1250.00"
+      }
+    ],
+    "taxable_value": "1250.00",
+    "gst_rate": "18",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "225.00",
+    "grand_total": "1475.00"
+  },
+  "invoice-03.pdf": {
+    "invoice_id": "INV-2026-003",
+    "invoice_date": "2026-12-03",
+    "supplier_name": "Equipment Supplies 03",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "687.50",
+        "line_total": "1375.00"
+      }
+    ],
+    "taxable_value": "1375.00",
+    "gst_rate": "5",
+    "cgst": "34.38",
+    "sgst": "34.38",
+    "igst": "0.00",
+    "grand_total": "1443.76"
+  },
+  "invoice-04.pdf": {
+    "invoice_id": "INV-2026-004",
+    "invoice_date": "2026-12-04",
+    "supplier_name": "Equipment Supplies 04",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "33",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "750.00",
+        "line_total": "1500.00"
+      }
+    ],
+    "taxable_value": "1500.00",
+    "gst_rate": "12",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "180.00",
+    "grand_total": "1680.00"
+  },
+  "invoice-05.pdf": {
+    "invoice_id": "INV-2026-005",
+    "invoice_date": "2026-12-05",
+    "supplier_name": "Equipment Supplies 05",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "812.50",
+        "line_total": "1625.00"
+      }
+    ],
+    "taxable_value": "1625.00",
+    "gst_rate": "18",
+    "cgst": "146.25",
+    "sgst": "146.25",
+    "igst": "0.00",
+    "grand_total": "1917.50"
+  },
+  "invoice-06.pdf": {
+    "invoice_id": "INV-2026-006",
+    "invoice_date": "2026-12-06",
+    "supplier_name": "Equipment Supplies 06",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "33",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "875.00",
+        "line_total": "1750.00"
+      }
+    ],
+    "taxable_value": "1750.00",
+    "gst_rate": "5",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "87.50",
+    "grand_total": "1837.50"
+  },
+  "invoice-07.pdf": {
+    "invoice_id": "INV-2026-007",
+    "invoice_date": "2026-12-07",
+    "supplier_name": "Equipment Supplies 07",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "937.50",
+        "line_total": "1875.00"
+      }
+    ],
+    "taxable_value": "1875.00",
+    "gst_rate": "12",
+    "cgst": "112.50",
+    "sgst": "112.50",
+    "igst": "0.00",
+    "grand_total": "2100.00"
+  },
+  "invoice-08.pdf": {
+    "invoice_id": "INV-2026-008",
+    "invoice_date": "2026-12-08",
+    "supplier_name": "Equipment Supplies 08",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "33",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1000.00",
+        "line_total": "2000.00"
+      }
+    ],
+    "taxable_value": "2000.00",
+    "gst_rate": "18",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "360.00",
+    "grand_total": "2360.00"
+  },
+  "invoice-09.pdf": {
+    "invoice_id": "INV-2026-009",
+    "invoice_date": "2026-12-09",
+    "supplier_name": "Equipment Supplies 09",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1062.50",
+        "line_total": "2125.00"
+      }
+    ],
+    "taxable_value": "2125.00",
+    "gst_rate": "5",
+    "cgst": "53.13",
+    "sgst": "53.13",
+    "igst": "0.00",
+    "grand_total": "2231.26"
+  },
+  "invoice-10.pdf": {
+    "invoice_id": "INV-2026-010",
+    "invoice_date": "2026-12-10",
+    "supplier_name": "Equipment Supplies 10",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "33",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1125.00",
+        "line_total": "2250.00"
+      }
+    ],
+    "taxable_value": "2250.00",
+    "gst_rate": "12",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "270.00",
+    "grand_total": "2520.00"
+  },
+  "invoice-11.pdf": {
+    "invoice_id": "INV-2026-011",
+    "invoice_date": "2026-12-11",
+    "supplier_name": "Equipment Supplies 11",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1187.50",
+        "line_total": "2375.00"
+      }
+    ],
+    "taxable_value": "2375.00",
+    "gst_rate": "18",
+    "cgst": "213.75",
+    "sgst": "213.75",
+    "igst": "0.00",
+    "grand_total": "2802.50"
+  },
+  "invoice-12.pdf": {
+    "invoice_id": "INV-2026-012",
+    "invoice_date": "2026-12-12",
+    "supplier_name": "Equipment Supplies 12",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "33",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1250.00",
+        "line_total": "2500.00"
+      }
+    ],
+    "taxable_value": "2500.00",
+    "gst_rate": "5",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "125.00",
+    "grand_total": "2625.00"
+  },
+  "invoice-13.pdf": {
+    "invoice_id": "INV-2026-013",
+    "invoice_date": "2026-12-13",
+    "supplier_name": "Equipment Supplies 13",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1312.50",
+        "line_total": "2625.00"
+      }
+    ],
+    "taxable_value": "2625.00",
+    "gst_rate": "12",
+    "cgst": "157.50",
+    "sgst": "157.50",
+    "igst": "0.00",
+    "grand_total": "2940.00"
+  },
+  "invoice-14.pdf": {
+    "invoice_id": "INV-2026-014",
+    "invoice_date": "2026-12-14",
+    "supplier_name": "Equipment Supplies 14",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "33",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1375.00",
+        "line_total": "2750.00"
+      }
+    ],
+    "taxable_value": "2750.00",
+    "gst_rate": "18",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "495.00",
+    "grand_total": "3252.00"
+  },
+  "invoice-15.pdf": {
+    "invoice_id": "INV-2026-015",
+    "invoice_date": "2026-12-15",
+    "supplier_name": "Equipment Supplies 15",
+    "supplier_gstin": null,
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1437.50",
+        "line_total": "2875.00"
+      }
+    ],
+    "taxable_value": "2875.00",
+    "gst_rate": "5",
+    "cgst": "71.88",
+    "sgst": "71.88",
+    "igst": "0.00",
+    "grand_total": "3018.76"
+  }
+}

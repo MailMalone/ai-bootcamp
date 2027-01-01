@@ -142,3 +142,9 @@ Run `uv run --extra api uvicorn app.main:app` from the repository root. `/health
 ## Day 14 — LangGraph agent
 
 `uv run --extra agent -m ai_bootcamp.agent "What is the status of T-001?"` starts the tool loop. Ticket lookups interrupt for human approval; the CLI prints the state trace. See `day14/conversations.md` for ten executed scripted checks and `day14/README.md` for scope and live-model status.
+
+## Day 15 — Invoice extraction
+
+`uv run --extra invoices day15/extract.py` processes 15 sample PDFs, validates line/tax/total arithmetic, writes per-field `accuracy.csv`, and queues uncertain or invalid invoices in `approval_queue.json`. Optional `--engine ocr` needs Tesseract; `--engine vision` needs an Anthropic key. See `day15/README.md` for the measured 93.33% field match rate, three review cases and limits.
+
+Run all available tests with `uv run --all-extras pytest -q`. API and agent tests skip when their optional extras are absent.
