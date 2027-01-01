@@ -138,3 +138,7 @@ See `day12/blog-draft.md`, `day12/retro.md`, and `day12/revision.md`. The blog i
 ## Day 13 — FastAPI service
 
 Run `uv run --extra api uvicorn app.main:app` from the repository root. `/health` and `/docs` are public locally; `/ask` requires `X-API-Key`. See `day13-api.md` for setup, validation and deployment limits.
+
+## Day 14 — LangGraph agent
+
+`uv run --extra agent -m ai_bootcamp.agent "What is the status of T-001?"` starts the tool loop. Ticket lookups interrupt for human approval; the CLI prints the state trace. See `day14/conversations.md` for ten executed scripted checks and `day14/README.md` for scope and live-model status.
