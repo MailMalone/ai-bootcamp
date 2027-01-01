@@ -29,7 +29,7 @@ def test_line_total_mismatch(row):
     assert 'line_1_total' in validate_math(Invoice.model_validate(row))
 
 def test_scanned_pdf_never_silently_treated_as_text(monkeypatch):
-    monkeypatch.setattr('ai_bootcamp.invoices.shutil.which',lambda name:None)
+    monkeypatch.setattr('ai_bootcamp.invoices.find_tesseract',lambda:None)
     result=extract(ROOT/'day15/invoices/invoice-13.pdf')
     assert result['status']=='needs_approval' and result['issues']==['ocr_unavailable']
 

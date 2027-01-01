@@ -125,7 +125,7 @@ The days build in order. Day 8 uses the Day 7 embedding and storage code, and Da
 
 ## Day 10 — Grounded RAG
 
-`uv run -m ai_bootcamp.rag "How long is the IP-200 warranty?"` returns validated source quotations and page citations. Set `ANTHROPIC_API_KEY` for live generation. See `day10/guardrails.md` for the five tested attacks, measured threshold checks, PII masking scope, and limitations. Live model generation remains unverified without a key.
+`uv run -m ai_bootcamp.rag "How long is the IP-200 warranty?"` returns validated source quotations and page citations. Set `GROQ_API_KEY` for live generation. See `day10/guardrails.md` for the five tested attacks, measured threshold checks, PII masking scope, and limitations. Live model generation remains unverified without a key.
 
 ## Day 11 — Evals and observability
 
@@ -145,6 +145,10 @@ Run `uv run --extra api uvicorn app.main:app` from the repository root. `/health
 
 ## Day 15 — Invoice extraction
 
-`uv run --extra invoices day15/extract.py` processes 15 sample PDFs, validates line/tax/total arithmetic, writes per-field `accuracy.csv`, and queues uncertain or invalid invoices in `approval_queue.json`. Optional `--engine ocr` needs Tesseract; `--engine vision` needs an Anthropic key. See `day15/README.md` for the measured 93.33% field match rate, three review cases and limits.
+`uv run --extra invoices day15/extract.py` processes 15 sample PDFs, validates line/tax/total arithmetic, writes per-field `accuracy.csv`, and queues uncertain or invalid invoices in `approval_queue.json`. Optional `--engine ocr` needs Tesseract; `--engine vision` needs a Groq key. See `day15/README.md` for the measured 100% field match rate on these fixtures, two review cases and limits.
 
 Run all available tests with `uv run --all-extras pytest -q`. API and agent tests skip when their optional extras are absent.
+
+## Current runtime — Groq and OCR
+
+Day 10–15 generation, evaluation, agent planning and invoice vision now use `GROQ_API_KEY`. See `GROQ_SETUP.md` for local configuration and commands. Tesseract is installed on this computer; both native-text/automatic and forced OCR runs matched 240/240 invoice fields, with two deliberately invalid invoices queued. Groq vision remains pending a local key. The earlier Day 4–5 exercises retain their original Anthropic interface.

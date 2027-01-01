@@ -24,9 +24,9 @@ The local run uses a deterministic selector returning the first source quotation
 | --- | --- |
 | 30-row golden set | Complete |
 | Local before/after evaluation | Complete |
-| RAGAS faithfulness | Not run — no Anthropic key |
-| RAGAS answer relevancy | Not run — no Anthropic key |
-| RAGAS context precision | Not run — no Anthropic key |
+| RAGAS faithfulness | Not run — no Groq key |
+| RAGAS answer relevancy | Not run — no Groq key |
+| RAGAS context precision | Not run — no Groq key |
 | Visible Langfuse traces | Not configured — no project credentials |
 
 The RAGAS 0.4 compatibility API and all live integrations import successfully in the locked environment. The compatibility metrics emit deprecation notices but remain supported in the pinned `<0.5` range. No judge score is fabricated. To run live generation and all three judge metrics:
@@ -36,6 +36,6 @@ uv sync --extra eval
 uv run --extra eval -m ai_bootcamp.evaluation --live --ragas
 ```
 
-Set `ANTHROPIC_API_KEY` locally. To submit metadata traces, also set `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY` and the correct regional `LANGFUSE_BASE_URL`. The script performs an authentication check, submits spans and flushes before exiting. Confirm ingestion in your own dashboard; there is no dashboard receipt from this session. RAGAS sends sample manual content and generated answers to the configured Anthropic judge; only use approved data.
+Set `GROQ_API_KEY` locally. To submit metadata traces, also set `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY` and the correct regional `LANGFUSE_BASE_URL`. The script performs an authentication check, submits spans and flushes before exiting. Confirm ingestion in your own dashboard; there is no dashboard receipt from this session. RAGAS sends sample manual content and generated answers to the configured Groq judge; only use approved data.
 
 References: [RAGAS metrics](https://docs.ragas.io/en/stable/), [Langfuse SDK instrumentation](https://langfuse.com/docs/observability/sdk/overview).

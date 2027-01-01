@@ -17,4 +17,4 @@ These are scripted planner/tool-protocol tests running the real LangGraph state 
 
 The approved, denied and missing-ticket cases all pause on a real graph interrupt before exposing ticket data. The tests resume with a simulated human decision. The step-cap case deliberately requests another call until the cap produces a clarification response.
 
-Live tool selection and answer quality remain unverified without ANTHROPIC_API_KEY. Run `uv run --extra agent -m ai_bootcamp.agent "What is the status of T-001?"` to try it interactively.
+Live tool selection and answer quality remain unverified without GROQ_API_KEY. Run `uv run --extra agent -m ai_bootcamp.agent "What is the status of T-001?"` to try it interactively.

@@ -21,8 +21,8 @@ def quote_first(question, contexts):
 
 def run(live=False, ragas=False):
     load_dotenv()
-    if live and not os.getenv('ANTHROPIC_API_KEY'):
-        raise RuntimeError('Live evaluation requires ANTHROPIC_API_KEY.')
+    if live and not os.getenv('GROQ_API_KEY'):
+        raise RuntimeError('Live evaluation requires GROQ_API_KEY.')
     if ragas and not live:
         raise ValueError('--ragas requires --live; no synthetic judge scores are generated.')
     from ai_bootcamp.hybrid import Retriever
@@ -69,10 +69,10 @@ def run(live=False, ragas=False):
         from ragas.llms import LangchainLLMWrapper
         from ragas.embeddings import LangchainEmbeddingsWrapper
         from ragas.metrics import Faithfulness, AnswerRelevancy, ContextPrecision
-        from langchain_anthropic import ChatAnthropic
+        from langchain_groq import ChatGroq
         from langchain_huggingface import HuggingFaceEmbeddings
-        from ai_bootcamp.chat import MODEL
-        judge=LangchainLLMWrapper(ChatAnthropic(model=MODEL,temperature=0))
+        from ai_bootcamp.groq_backend import text_model
+        judge=LangchainLLMWrapper(ChatGroq(model=text_model(),temperature=0,timeout=60,max_retries=2,max_tokens=4096))
         embeddings=LangchainEmbeddingsWrapper(HuggingFaceEmbeddings(model_name='intfloat/multilingual-e5-small'))
         scores=evaluate(EvaluationDataset.from_list(samples),metrics=[Faithfulness(llm=judge),
             AnswerRelevancy(llm=judge,embeddings=embeddings),ContextPrecision(llm=judge)],raise_exceptions=True)

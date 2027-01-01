@@ -12,8 +12,8 @@ flowchart LR
 
 The tools are `rag_search`, `ticket_lookup` and `calculator`. Ticket lookup accesses original local fixtures only and requires approval before returning data. It does not create tickets. The calculator parses a bounded arithmetic AST; it does not evaluate arbitrary Python. Rag search calls the grounded Day 10 service. The graph uses an in-memory checkpointer; approval resume works in the same process and thread, not after process restart. State trace entries are printed by the CLI.
 
-The live planner uses Claude tool calls with JSON schemas. Tool messages return to the model until it answers or reaches the configurable cap (default five planner calls plus a final stop message). Tool outputs are untrusted data, and the cap bounds cost and looping. Calls are local and serial. There is no production session isolation, durable checkpointing or ticket-system integration in this exercise.
+The live planner uses Groq tool calls with JSON schemas. Tool messages return to the model until it answers or reaches the configurable cap (default five planner calls plus a final stop message). Tool outputs are untrusted data, and the cap bounds cost and looping. Calls are local and serial. There is no production session isolation, durable checkpointing or ticket-system integration in this exercise.
 
-`uv run --extra api --extra eval --extra agent --locked pytest -q` passed 37 tests, including the ten graph conversations recorded in `conversations.md`. The generated report was also executed against the graph. The live planner needs an Anthropic key and has not been run.
+`uv run --extra api --extra eval --extra agent --locked pytest -q` passed 37 tests, including the ten graph conversations recorded in `conversations.md`. The generated report was also executed against the graph. The live planner needs an Groq key and has not been run.
 
 Docs: [LangGraph interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts), [LangGraph quickstart](https://docs.langchain.com/oss/python/langgraph/quickstart).

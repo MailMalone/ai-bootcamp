@@ -1,6 +1,6 @@
 # Day 10 — Grounded answers and guardrails
 
-The pipeline masks supported PII patterns before retrieval and generation, reranks evidence, drops raw cross-encoder scores below 0, and asks Claude to select exact quotations. It validates chunk IDs and contiguous quotations, then constructs `[source, p. page]` citations in code. Unsupported IDs, invented quotations, malformed output and empty evidence fail closed. The raw reranker score is not a probability.
+The pipeline masks supported PII patterns before retrieval and generation, reranks evidence, drops raw cross-encoder scores below 0, and asks the Groq model to select exact quotations. It validates chunk IDs and contiguous quotations, then constructs `[source, p. page]` citations in code. Unsupported IDs, invented quotations, malformed output and empty evidence fail closed. The raw reranker score is not a probability.
 
 ## Measured checks
 
@@ -18,7 +18,7 @@ The pipeline masks supported PII patterns before retrieval and generation, reran
 
 ## Run
 
-Build the heading index from Day 8 and set `ANTHROPIC_API_KEY` locally, then run:
+Build the heading index from Day 8 and set `GROQ_API_KEY` locally, then run:
 
 ```sh
 uv run -m ai_bootcamp.rag "How long is the IP-200 warranty?"
