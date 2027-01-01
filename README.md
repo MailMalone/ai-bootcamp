@@ -130,3 +130,7 @@ The days build in order. Day 8 uses the Day 7 embedding and storage code, and Da
 ## Day 11 — Evals and observability
 
 `uv run --extra eval -m ai_bootcamp.evaluation` runs 30 local retrieval/citation checks with an offline selector. Add `--live --ragas` for real generation and judge scores after configuring credentials. See `day11/eval_report.md` for measured results, the top-context fix, and unrun integrations.
+
+## Day 12 — Week 2 review
+
+See `day12/blog-draft.md`, `day12/retro.md`, and `day12/revision.md`. The blog is unpublished. The official Quiz 2 has not been supplied or taken; no score is claimed.
