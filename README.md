@@ -134,3 +134,7 @@ The days build in order. Day 8 uses the Day 7 embedding and storage code, and Da
 ## Day 12 — Week 2 review
 
 See `day12/blog-draft.md`, `day12/retro.md`, and `day12/revision.md`. The blog is unpublished. The official Quiz 2 has not been supplied or taken; no score is claimed.
+
+## Day 13 — FastAPI service
+
+Run `uv run --extra api uvicorn app.main:app` from the repository root. `/health` and `/docs` are public locally; `/ask` requires `X-API-Key`. See `day13-api.md` for setup, validation and deployment limits.
