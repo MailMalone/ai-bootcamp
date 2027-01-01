@@ -126,3 +126,7 @@ The days build in order. Day 8 uses the Day 7 embedding and storage code, and Da
 ## Day 10 — Grounded RAG
 
 `uv run -m ai_bootcamp.rag "How long is the IP-200 warranty?"` returns validated source quotations and page citations. Set `ANTHROPIC_API_KEY` for live generation. See `day10/guardrails.md` for the five tested attacks, measured threshold checks, PII masking scope, and limitations. Live model generation remains unverified without a key.
+
+## Day 11 — Evals and observability
+
+`uv run --extra eval -m ai_bootcamp.evaluation` runs 30 local retrieval/citation checks with an offline selector. Add `--live --ragas` for real generation and judge scores after configuring credentials. See `day11/eval_report.md` for measured results, the top-context fix, and unrun integrations.

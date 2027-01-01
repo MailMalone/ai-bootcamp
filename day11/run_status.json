@@ -1,0 +1,12 @@
+{
+  "mode": "offline-selector",
+  "cases": 30,
+  "local_metrics": {
+    "retrieval_hit_at_3": 1.0,
+    "context_precision_before": 0.6205555555555555,
+    "context_precision_after": 1.0,
+    "citation_hit": 1.0
+  },
+  "langfuse": "not configured",
+  "ragas": "not run"
+}
