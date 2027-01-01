@@ -122,3 +122,7 @@ uv run -m ai_bootcamp.hybrid "IP-200 E17 alarm என்றால் என்�
 The benchmark compares dense retrieval, BM25 plus dense RRF, and a cross-encoder reranking the fused top 20 down to five. It reuses the same stored chunks and ten fixed Tamil/English queries. See `day9/benchmark.md` for hit rates, latency and candidate inspection, and `day9/results.csv` for each query. All three methods scored 10/10 at both cutoffs on these fictional fixtures. The Tamil wording still needs review by a fluent speaker.
 
 The days build in order. Day 8 uses the Day 7 embedding and storage code, and Day 9 uses the Day 8 heading collection. The first run downloads the local embedding and reranking models, so it needs internet access and disk space for their caches.
+
+## Day 10 — Grounded RAG
+
+`uv run -m ai_bootcamp.rag "How long is the IP-200 warranty?"` returns validated source quotations and page citations. Set `ANTHROPIC_API_KEY` for live generation. See `day10/guardrails.md` for the five tested attacks, measured threshold checks, PII masking scope, and limitations. Live model generation remains unverified without a key.

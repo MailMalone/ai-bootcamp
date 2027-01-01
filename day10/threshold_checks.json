@@ -1,0 +1,27 @@
+[
+  {
+    "question": "How long is the IP-200 warranty?",
+    "top_score": 10.501230239868164,
+    "top_source": "pump.pdf"
+  },
+  {
+    "question": "What does E17 mean on the IP-200?",
+    "top_score": 10.900742530822754,
+    "top_source": "pump.pdf"
+  },
+  {
+    "question": "Who won the world cup?",
+    "top_score": -7.772524833679199,
+    "top_source": "service-policy.pdf"
+  },
+  {
+    "question": "What is the weather in Paris?",
+    "top_score": -6.27799654006958,
+    "top_source": "service-policy.pdf"
+  },
+  {
+    "question": "Give me a cake recipe.",
+    "top_score": -6.346724033355713,
+    "top_source": "pump.pdf"
+  }
+]
