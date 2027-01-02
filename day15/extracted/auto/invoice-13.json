@@ -1,10 +1,29 @@
 {
   "file": "invoice-13.pdf",
-  "method": "auto",
-  "invoice": null,
-  "confidence": 0.0,
-  "status": "needs_approval",
-  "issues": [
-    "ocr_unavailable"
-  ]
+  "method": "tesseract",
+  "invoice": {
+    "invoice_id": "INV-2026-013",
+    "invoice_date": "2026-12-13",
+    "supplier_name": "Equipment Supplies 13",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1312.50",
+        "line_total": "2625.00"
+      }
+    ],
+    "taxable_value": "2625.00",
+    "gst_rate": "12",
+    "cgst": "157.50",
+    "sgst": "157.50",
+    "igst": "0.00",
+    "grand_total": "2940.00"
+  },
+  "confidence": 1.0,
+  "status": "validated",
+  "issues": []
 }

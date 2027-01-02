@@ -7,7 +7,7 @@ from functools import lru_cache
 from time import perf_counter
 from uuid import uuid4
 
-from anthropic import APIError
+from groq import APIError
 from dotenv import load_dotenv
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.security import APIKeyHeader

@@ -1,0 +1,31 @@
+{
+  "file": "invoice-15.pdf",
+  "method": "vision",
+  "invoice": {
+    "invoice_id": "INV-2026-015",
+    "invoice_date": "2026-12-15",
+    "supplier_name": "Equipment Supplies 15",
+    "supplier_gstin": null,
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "1437.5",
+        "line_total": "2875"
+      }
+    ],
+    "taxable_value": "2875",
+    "gst_rate": "5",
+    "cgst": "71.88",
+    "sgst": "71.88",
+    "igst": "0",
+    "grand_total": "3018.76"
+  },
+  "confidence": 0.5,
+  "status": "needs_approval",
+  "issues": [
+    "supplier_gstin_missing_or_malformed"
+  ]
+}

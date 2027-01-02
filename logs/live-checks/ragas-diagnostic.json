@@ -1,0 +1,9 @@
+{
+  "error_type": "RateLimitError",
+  "http_status": 429,
+  "code": "rate_limit_exceeded",
+  "type": "requests",
+  "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `[ORGANIZATION]` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",
+  "integration_fix": "RAGAS bypass_n=True: issue separate prompts with Groq n=1 instead of n=3.",
+  "regression": "Three-completion request tested through the real RAGAS wrapper and a constrained mock Groq endpoint."
+}

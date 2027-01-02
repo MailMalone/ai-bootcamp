@@ -1,0 +1,18 @@
+{
+  "configured": {
+    "GROQ_API_KEY": true,
+    "LANGFUSE_PUBLIC_KEY": true,
+    "LANGFUSE_SECRET_KEY": true,
+    "LANGFUSE_BASE_URL": true,
+    "BOOTCAMP_API_KEY": true
+  },
+  "groq_auth": "ok",
+  "model_availability": {
+    "openai/gpt-oss-20b": true,
+    "qwen/qwen3.8-27b": true
+  },
+  "available_vision_candidates": [
+    "qwen/qwen3.8-27b"
+  ],
+  "langfuse_auth": true
+}

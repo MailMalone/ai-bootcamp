@@ -1,0 +1,9 @@
+{
+  "engine": "vision",
+  "invoices": 15,
+  "validated": 13,
+  "queued": 2,
+  "correct_fields": 240,
+  "total_fields": 240,
+  "field_accuracy": 1.0
+}

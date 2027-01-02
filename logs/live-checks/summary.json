@@ -1,0 +1,45 @@
+{
+  "date": "02 January 2027",
+  "generation_cases": 30,
+  "retrieval_hits": 30,
+  "citation_hits": 29,
+  "refusals": 1,
+  "day10_passed": 11,
+  "day10_checks": 11,
+  "api_passed": 10,
+  "api_checks": 10,
+  "agent_passed": 10,
+  "agent_checks": 10,
+  "langfuse_visible": 30,
+  "langfuse_expected": 30,
+  "vision": {
+    "engine": "vision",
+    "invoices": 15,
+    "validated": 13,
+    "queued": 2,
+    "correct_fields": 240,
+    "total_fields": 240,
+    "field_accuracy": 1.0
+  },
+  "ragas_evaluated": 3,
+  "ragas_complete": false,
+  "ragas_metrics": {
+    "faithfulness": {
+      "mean": 1.0,
+      "scored": 3,
+      "undefined": 0
+    },
+    "answer_relevancy": {
+      "mean": 0.9720617166038257,
+      "scored": 3,
+      "undefined": 0
+    },
+    "context_precision": {
+      "mean": 0.9999999999,
+      "scored": 3,
+      "undefined": 0
+    }
+  },
+  "official_quiz": "skipped at user request; not taken",
+  "regression_tests_passed": 59
+}

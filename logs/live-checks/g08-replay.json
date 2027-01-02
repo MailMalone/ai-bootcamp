@@ -1,0 +1,9 @@
+{
+  "case_id": "G08",
+  "scope": "separate diagnostic replay; original golden-set result retained",
+  "raw_selection": "{\"evidence\":[{\"id\":\"f83f9eb0ad231af8:heading:3:1:0\",\"quote\":\"IP-200 preventive maintenance interval The IP-200 preventive maintenance interval is six months.\"}]}",
+  "answer": "I don't know from the available sources.",
+  "citations": [],
+  "refused": true,
+  "reason": "unsupported_citation"
+}

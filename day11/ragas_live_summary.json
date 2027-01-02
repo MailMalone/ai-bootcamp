@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "status": "quota_blocked",
+  "evaluated_cases": 3,
+  "remaining_cases": 27,
+  "quota": "100 requests per day",
+  "metrics": {
+    "faithfulness": {
+      "mean": 1.0,
+      "scored": 3,
+      "unscored": 27
+    },
+    "answer_relevancy": {
+      "mean": 0.9720617166038257,
+      "scored": 3,
+      "unscored": 27
+    },
+    "context_precision": {
+      "mean": 0.9999999999,
+      "scored": 3,
+      "unscored": 27
+    }
+  }
+}
