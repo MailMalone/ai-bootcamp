@@ -19,6 +19,21 @@ def quote_first(question, contexts):
     return json.dumps({'evidence': [{'id': contexts[0]['id'], 'quote': contexts[0]['text']}]})
 
 
+def make_groq_judge(**overrides):
+    """Keep Groq n=1 while RAGAS requests several independent completions."""
+    from langchain_core.rate_limiters import InMemoryRateLimiter
+    from langchain_groq import ChatGroq
+    from ragas.llms import LangchainLLMWrapper
+    from ai_bootcamp.groq_backend import text_model
+    options={'model':text_model(),'temperature':0,'timeout':60,'max_retries':5,'max_tokens':4096,
+        'rate_limiter':InMemoryRateLimiter(requests_per_second=float(os.getenv('GROQ_JUDGE_RPS','0.14')),
+            check_every_n_seconds=0.1,max_bucket_size=1)}
+    options.update(overrides)
+    # ChatGroq exposes n, but its server accepts only one completion per request.
+    # bypass_n makes RAGAS issue separate prompts instead of sending n=3.
+    return LangchainLLMWrapper(ChatGroq(**options),bypass_n=True)
+
+
 def run(live=False, ragas=False):
     load_dotenv()
     if live and not os.getenv('GROQ_API_KEY'):
@@ -66,16 +81,18 @@ def run(live=False, ragas=False):
         'langfuse':'submitted' if client else 'not configured','ragas':'not run'}
     if ragas:
         from ragas import EvaluationDataset, evaluate
+        from ragas.run_config import RunConfig
         from ragas.llms import LangchainLLMWrapper
         from ragas.embeddings import LangchainEmbeddingsWrapper
         from ragas.metrics import Faithfulness, AnswerRelevancy, ContextPrecision
         from langchain_groq import ChatGroq
         from langchain_huggingface import HuggingFaceEmbeddings
         from ai_bootcamp.groq_backend import text_model
-        judge=LangchainLLMWrapper(ChatGroq(model=text_model(),temperature=0,timeout=60,max_retries=2,max_tokens=4096))
+        judge=make_groq_judge()
         embeddings=LangchainEmbeddingsWrapper(HuggingFaceEmbeddings(model_name='intfloat/multilingual-e5-small'))
         scores=evaluate(EvaluationDataset.from_list(samples),metrics=[Faithfulness(llm=judge),
-            AnswerRelevancy(llm=judge,embeddings=embeddings),ContextPrecision(llm=judge)],raise_exceptions=True)
+            AnswerRelevancy(llm=judge,embeddings=embeddings),ContextPrecision(llm=judge)],
+            run_config=RunConfig(max_workers=1,timeout=180,max_retries=3),raise_exceptions=True)
         scores.to_pandas().to_csv(folder/'ragas_scores.csv',index=False)
         status['ragas']='completed'
     (folder/'run_status.json').write_text(json.dumps(status,indent=2)+'\n',encoding='utf-8')

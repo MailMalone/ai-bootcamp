@@ -18,6 +18,12 @@ The development questions are closely tied to the sample documents. Add independ
 
 ## Pending human/external work
 
-The official Quiz 2 questions or quiz link are not present in the supplied guide. No official quiz has been taken and no score is claimed. `revision.md` provides a practice study guide only. Group stand-up/retro and the shared Daily Task Sheet require the participants; no attendance, sheet entry or peer review is claimed. The blog is a local draft, not a publication.
+The user requested skipping Quiz 2. No official quiz has been taken and no score is claimed. `revision.md` provides a practice study guide only. Group stand-up/retro and the shared Daily Task Sheet require the participants; no attendance, sheet entry or peer review is claimed. The blog is a local draft, not a publication.
 
-Live RAGAS and visible Langfuse traces need credentials. They remain explicit blockers rather than invented results.
+Credentials were subsequently configured. Langfuse traces are verified; RAGAS has a partial live score set and is blocked by the configured model’s daily quota. See the current validation section below.
+
+<!-- LIVE_VALIDATION -->
+## Live validation — 02 January 2027
+
+Quiz 2 was skipped at the user’s request; no quiz was taken or scored. The blog draft, revision notes and retrospective are present. Credential-dependent model checks were subsequently run; see `../logs/day10-15-live-checks.md` for measured results and the RAGAS quota blocker.
+<!-- /LIVE_VALIDATION -->

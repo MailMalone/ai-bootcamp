@@ -33,15 +33,23 @@ uv run --extra api uvicorn app.main:app --host 127.0.0.1 --port 8000
 
 Rebuild the Day 8 heading index on a fresh checkout before using RAG. This computer's saved project includes the local index. Tesseract 5.4.0 is installed at `C:\Program Files\Tesseract-OCR\tesseract.exe`; executable discovery handles a shell whose PATH has not refreshed. On another computer, install Tesseract or set `TESSERACT_CMD` to its absolute executable path.
 
-## Verified in this update
+## Latest verified checks
 
-- Automatic/native-text extraction: 15 PDFs, 240/240 field matches, 13 validated and two queued.
-- Forced Tesseract OCR: 15 PDFs, 240/240 field matches, 13 validated and two queued.
-- The review cases are the deliberately wrong grand total and missing supplier GSTIN.
-- 58 tests passed, including Groq SDK requests against a local mock transport, image encoding, schema rejection, missing-key handling, sanitized API failures and a complete calculator tool loop through the real graph.
-- The Groq-backed RAGAS judge constructs successfully without making a request. Its pinned RAGAS compatibility wrapper emits a deprecation warning.
-- Live Groq vision, answer generation, tool selection and judge scoring are pending a real local key. No live-model score is claimed. JSON mode still goes through Pydantic validation and invoice arithmetic checks.
+- Native/automatic extraction, forced Tesseract OCR and live Groq vision each matched 240/240 fields across 15 synthetic invoices. Each queued the two deliberately invalid invoices.
+- Live RAG retrieved expected evidence for 30/30 questions and emitted expected cited answers for 29/30. One altered quotation was rejected and returned as a refusal.
+- All 30 Langfuse traces were retrieved through its API after export.
+- Day 10 checks: 11/11; live API checks: 10/10; live agent conversations: 10/10.
+- 59 regression tests passed, including the Groq/RAGAS multi-completion compatibility fix.
+- RAGAS has three completed case score sets. The configured model reached its observed 100-request daily allowance; 27 cases remain. The partial means are explicitly labeled with their coverage.
+- Quiz 2 was skipped at the user’s request.
 
-Raw OCR fields and image/vision JSON use the same validation and review routing. Missing keys fail before a vision benchmark writes files, preserving existing results.
+See `logs/day10-15-live-checks.md` and `logs/day10-15-copy-paste.md` for the measured results. Resume checkpointed judging after adequate quota is available:
+
+```sh
+uv run --all-extras python scripts/run_live_checks.py judge
+uv run --all-extras python scripts/write_live_report.py
+```
+
+The RAGAS wrapper sends separate Groq requests for independent completions (`bypass_n=True`), and its local limiter defaults to 0.14 requests/second. `GROQ_JUDGE_RPS` can be adjusted within your account’s actual limit. Judging stops and checkpoints when the service reports a daily quota error. It does not regenerate completed golden answers or scored judge cases on resume. The pinned RAGAS compatibility wrapper emits a deprecation warning.
 
 Docs: https://console.groq.com/docs/vision and https://docs.langchain.com/oss/python/integrations/chat/groq

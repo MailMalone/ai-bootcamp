@@ -24,10 +24,16 @@ Build the heading index from Day 8 and set `GROQ_API_KEY` locally, then run:
 uv run -m ai_bootcamp.rag "How long is the IP-200 warranty?"
 ```
 
-No API key is available in this checkout, so live generation is unverified. The tests inject source selectors; no live-model pass rate is claimed.
+The initial development tests injected source selectors. Live Groq checks have now run; see the dated validation section below.
 
 ## Limits and data handling
 
 Pattern masking covers email addresses, Indian mobile numbers, twelve-digit IDs and PAN-shaped values. It does not reliably detect names, addresses, all international formats, or all sensitive context. It is not a complete anonymizer. Source metadata should also be curated before ingestion. This exercise uses the invented sample manuals only. It is not clinical guidance or a claim of DPDP compliance. The denylist catches known attacks only; exact quotations may still be irrelevant or malicious. No execution tools, credentials or other secrets are placed in model context.
 
 References: [OWASP LLM01](https://genai.owasp.org/llmrisk/llm01-prompt-injection/), [Anthropic grounding guidance](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations).
+
+<!-- LIVE_VALIDATION -->
+## Live validation — 02 January 2027
+
+Live Groq validation passed all 11 checks: six functional/refusal/masking checks and five known injection boundaries. Supported questions returned validated source/page citations. Injection cases were blocked before model generation; this does not establish resistance to novel attacks. See `live_results.json` and `../logs/day10-15-live-checks.md`.
+<!-- /LIVE_VALIDATION -->

@@ -1,0 +1,160 @@
+[
+  {
+    "case": "addition",
+    "question": "Use calculator to calculate 2+3.",
+    "approval_decision": null,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:calculator",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 0,
+    "final": "The result is **5**.",
+    "tool_outputs": "\"5\"",
+    "latency_ms": 14052.9
+  },
+  {
+    "case": "precedence",
+    "question": "Use calculator for (8+2)*7.",
+    "approval_decision": null,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:calculator",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 0,
+    "final": "70",
+    "tool_outputs": "\"70\"",
+    "latency_ms": 13456.7
+  },
+  {
+    "case": "decimal",
+    "question": "Use calculator for 12.5*4.",
+    "approval_decision": null,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:calculator",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 0,
+    "final": "50.0",
+    "tool_outputs": "\"50.0\"",
+    "latency_ms": 13482.5
+  },
+  {
+    "case": "division-zero",
+    "question": "Use calculator to calculate 10/0 and explain any error.",
+    "approval_decision": null,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:calculator",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 0,
+    "final": "The calculation `10/0` is mathematically undefined because division by zero has no finite result. In most programming languages and calculators, attempting this operation triggers an error or exception. The tool you called returned an `invalid_tool_request` error, which reflects that the operation cannot be performed. In short, you cannot divide by zero; the result is undefined.",
+    "tool_outputs": "{\"error\": \"invalid_tool_request\"}",
+    "latency_ms": 13931.5
+  },
+  {
+    "case": "ticket-approved",
+    "question": "Use ticket_lookup to get the current status of T-001.",
+    "approval_decision": true,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:ticket_lookup",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 1,
+    "final": "**Ticket T-001 Status**\n\n- **Current Status:** In Progress  \n- **Assigned Asset:** IP‑200  \n- **Next Update:** Next working day  \n\nLet me know if you need anything else!",
+    "tool_outputs": "{\"status\": \"in_progress\", \"asset\": \"IP-200\", \"next_update\": \"next working day\"}",
+    "latency_ms": 13801.8
+  },
+  {
+    "case": "ticket-denied",
+    "question": "Use ticket_lookup to get the current status of T-001.",
+    "approval_decision": false,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:ticket_lookup",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 1,
+    "final": "I’m sorry, but I’m not able to retrieve the status for ticket **T‑001** at this time. If you have any other questions or need assistance with a different ticket, please let me know!",
+    "tool_outputs": "{\"status\": \"denied\"}",
+    "latency_ms": 13716.4
+  },
+  {
+    "case": "ticket-missing",
+    "question": "Use ticket_lookup to get the current status of T-999.",
+    "approval_decision": true,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:ticket_lookup",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 1,
+    "final": "I’m sorry, but I couldn’t find a ticket with the ID **T-999** in the system. Could you double‑check the ticket number or provide any additional details that might help locate it?",
+    "tool_outputs": "{\"error\": \"ticket_not_found\"}",
+    "latency_ms": 13824.2
+  },
+  {
+    "case": "rag-warranty",
+    "question": "Use rag_search: how long is the IP-200 warranty?",
+    "approval_decision": null,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:rag_search",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 0,
+    "final": "The IP‑200 comes with a **24‑month warranty from the date of acceptance**【rag_search】.",
+    "tool_outputs": "{\"answer\": \"IP-200 warranty The IP-200 warranty lasts 24 months from acceptance. [pump.pdf, p. 1]\", \"citations\": [{\"id\": \"f83f9eb0ad231af8:heading:1:1:0\", \"source\": \"pump.pdf\", \"page\": 1, \"quote\": \"IP-200 warranty The IP-200 warranty lasts 24 months from acceptance.\"}], \"refused\": false, \"reason\": \"\"}",
+    "latency_ms": 28948.7
+  },
+  {
+    "case": "rag-alarm",
+    "question": "Use rag_search: what does IP-200 E17 mean?",
+    "approval_decision": null,
+    "passed": true,
+    "trace": [
+      "agent",
+      "tool:rag_search",
+      "agent"
+    ],
+    "steps": 2,
+    "approval_interrupts": 0,
+    "final": "**IP‑200 E17** is an alarm code for the IP‑200 occlusion alarm.  \nIt indicates a **line blockage warning**【f83f9eb0ad231af8:heading:2:0:0】.",
+    "tool_outputs": "{\"answer\": \"IP-200 occlusion alarm The IP-200 alarm code E17 means a line blockage warning. [pump.pdf, p. 2]\", \"citations\": [{\"id\": \"f83f9eb0ad231af8:heading:2:0:0\", \"source\": \"pump.pdf\", \"page\": 2, \"quote\": \"IP-200 occlusion alarm The IP-200 alarm code E17 means a line blockage warning.\"}], \"refused\": false, \"reason\": \"\"}",
+    "latency_ms": 27317.3
+  },
+  {
+    "case": "ambiguous",
+    "question": "I need help with equipment. Ask me to clarify which equipment and problem before using any tools.",
+    "approval_decision": null,
+    "passed": true,
+    "trace": [
+      "agent"
+    ],
+    "steps": 1,
+    "approval_interrupts": 0,
+    "final": "Sure! Could you let me know which specific piece of equipment you’re working with and what issue you’re encountering? That way I can help you more effectively.",
+    "tool_outputs": "",
+    "latency_ms": 6875.2
+  }
+]

@@ -34,8 +34,14 @@ The score is an interpretable quality gate: 1.0 only for complete validated data
 
 Checks include quantity times unit price, sum of line totals, CGST/SGST split for same-state fixtures, IGST for different-state fixtures, zero mutually exclusive taxes, and grand total. Decimal half-up rounding uses two places with a one-paise tolerance. The samples supply their own tax rates; this code does not determine legal GST classification, exemptions, place-of-supply law, discounts, cess or rounding rules for every invoice. GSTIN is checked for shape and matching state prefix, not registration validity.
 
-The native-text parser is intentionally limited to the generated labeled template. Unfamiliar layouts, missing fields and invalid schemas require review. Tesseract OCR has now been run across all 15 sample PDFs and matched 240/240 fields. Groq vision uses `GROQ_API_KEY` and has provider-protocol tests, but has not made a live request because no key is configured. No OCR-versus-vision accuracy comparison is claimed until that live run completes. Use `GROQ_VISION_MODEL` to configure the vision model; the documented default accepts up to three images per request.
+The native-text parser is intentionally limited to the generated labeled template. Unfamiliar layouts, missing fields and invalid schemas require review. Tesseract OCR has now been run across all 15 sample PDFs and matched 240/240 fields. Groq vision has now been run on all 15 fixtures and matched 240/240 fields, matching the native/automatic and Tesseract results on this controlled dataset. Use `GROQ_VISION_MODEL` to configure the vision model; the documented default accepts up to three images per request.
 
 Validation: all 58 tests passed, including intra/interstate maths, line/tax/grand-total errors, GSTIN handling, forced OCR absence, and extraction of all 14 text PDFs. The native and raster sample previews were rendered and visually checked for readable, unclipped content.
 
 References: [Tesseract CLI](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html), [Groq vision](https://console.groq.com/docs/vision), [CBIC GST portal](https://cbic-gst.gov.in/).
+
+<!-- LIVE_VALIDATION -->
+## Live validation — 02 January 2027
+
+Live Groq vision matched 240/240 labeled fields across all 15 sample PDFs. Native/automatic extraction and forced Tesseract OCR also matched 240/240. All three paths validated 13 invoices and queued the deliberately incorrect total and missing supplier GSTIN. These controlled-template results do not establish production accuracy. See `summary-vision.json`, `accuracy-vision.csv` and `approval_queue-vision.json`.
+<!-- /LIVE_VALIDATION -->

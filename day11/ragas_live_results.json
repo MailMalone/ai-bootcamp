@@ -1,0 +1,54 @@
+[
+  {
+    "id": "G01",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:56:06.270190+00:00",
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9554006944254926,
+    "context_precision": 0.9999999999
+  },
+  {
+    "id": "G02",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:56:56.043127+00:00",
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9937639699723492,
+    "context_precision": 0.9999999999
+  },
+  {
+    "id": "G03",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:57:38.724278+00:00",
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9670204854136354,
+    "context_precision": 0.9999999999
+  },
+  {
+    "id": "G04",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:58:21.874418+00:00",
+    "error_type": "TypeError",
+    "http_status": null
+  },
+  {
+    "id": "G05",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:59:37.181646+00:00",
+    "error_type": "RateLimitError",
+    "http_status": 429
+  },
+  {
+    "id": "G06",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T09:00:34.284059+00:00",
+    "error_type": "RateLimitError",
+    "http_status": 429
+  },
+  {
+    "id": "G07",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T09:00:55.799407+00:00",
+    "error_type": "RateLimitError",
+    "http_status": 429
+  }
+]

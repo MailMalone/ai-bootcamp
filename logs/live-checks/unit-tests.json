@@ -1,0 +1,7 @@
+{
+  "command": "uv run --all-extras --locked pytest -q",
+  "passed": 59,
+  "warnings": 2,
+  "warning_scope": "RAGAS compatibility wrapper deprecation",
+  "recorded_at": "2027-01-02T09:08:02.201325+00:00"
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "case": "/health",
+    "http_status": 200,
+    "passed": true
+  },
+  {
+    "case": "/docs",
+    "http_status": 200,
+    "passed": true
+  },
+  {
+    "case": "/openapi.json",
+    "http_status": 200,
+    "passed": true
+  },
+  {
+    "case": "missing-key",
+    "http_status": 401,
+    "passed": true
+  },
+  {
+    "case": "wrong-key",
+    "http_status": 401,
+    "passed": true
+  },
+  {
+    "case": "empty",
+    "http_status": 422,
+    "passed": true
+  },
+  {
+    "case": "whitespace",
+    "http_status": 422,
+    "passed": true
+  },
+  {
+    "case": "oversized",
+    "http_status": 422,
+    "passed": true
+  },
+  {
+    "case": "live-answer",
+    "http_status": 200,
+    "passed": true,
+    "response": {
+      "answer": "IP-200 warranty The IP-200 warranty lasts 24 months from acceptance. [pump.pdf, p. 1]",
+      "citations": [
+        {
+          "id": "f83f9eb0ad231af8:heading:1:1:0",
+          "source": "pump.pdf",
+          "page": 1,
+          "quote": "IP-200 warranty The IP-200 warranty lasts 24 months from acceptance."
+        }
+      ],
+      "refused": false,
+      "reason": ""
+    }
+  },
+  {
+    "case": "live-refusal",
+    "http_status": 200,
+    "passed": true,
+    "response": {
+      "answer": "I don't know from the available sources.",
+      "citations": [],
+      "refused": true,
+      "reason": "weak_evidence"
+    }
+  }
+]

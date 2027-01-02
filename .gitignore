@@ -16,3 +16,6 @@ wheels/
 
 # Local vector database and model caches
 /.retrieval/
+
+# Local dashboard links contain the Langfuse project credential identifier
+/day11/langfuse_trace_links.json

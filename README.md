@@ -125,7 +125,7 @@ The days build in order. Day 8 uses the Day 7 embedding and storage code, and Da
 
 ## Day 10 — Grounded RAG
 
-`uv run -m ai_bootcamp.rag "How long is the IP-200 warranty?"` returns validated source quotations and page citations. Set `GROQ_API_KEY` for live generation. See `day10/guardrails.md` for the five tested attacks, measured threshold checks, PII masking scope, and limitations. Live model generation remains unverified without a key.
+`uv run -m ai_bootcamp.rag "How long is the IP-200 warranty?"` returns validated source quotations and page citations. Set `GROQ_API_KEY` for live generation. See `day10/guardrails.md` for the five tested attacks, measured threshold checks, PII masking scope, and limitations. Live generation has now been checked; see `logs/day10-15-live-checks.md`.
 
 ## Day 11 — Evals and observability
 
@@ -151,4 +151,8 @@ Run all available tests with `uv run --all-extras pytest -q`. API and agent test
 
 ## Current runtime — Groq and OCR
 
-Day 10–15 generation, evaluation, agent planning and invoice vision now use `GROQ_API_KEY`. See `GROQ_SETUP.md` for local configuration and commands. Tesseract is installed on this computer; both native-text/automatic and forced OCR runs matched 240/240 invoice fields, with two deliberately invalid invoices queued. Groq vision remains pending a local key. The earlier Day 4–5 exercises retain their original Anthropic interface.
+Day 10–15 generation, evaluation, agent planning and invoice vision now use `GROQ_API_KEY`. See `GROQ_SETUP.md` for local configuration and commands. Tesseract is installed on this computer; both native-text/automatic and forced OCR runs matched 240/240 invoice fields, with two deliberately invalid invoices queued. Live Groq vision also matched all 240 fields. Current live validation and the partial RAGAS quota blocker are recorded in `logs/day10-15-live-checks.md`. The earlier Day 4–5 exercises retain their original Anthropic interface.
+
+## Live validation results
+
+See `logs/day10-15-live-checks.md` for live RAG, verified Langfuse traces, API, agent and invoice checks. `logs/day10-15-copy-paste.md` contains individual-cell log entries. RAGAS judging is checkpointed at three completed cases because of the configured model’s daily quota. Quiz 2 was skipped at the user’s request.

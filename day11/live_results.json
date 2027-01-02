@@ -1,0 +1,835 @@
+[
+  {
+    "id": "G01",
+    "question": "Which form records the IP-200 serial number?",
+    "reference": "form EQ-17",
+    "source": "pump.pdf",
+    "page": 1,
+    "trace_id": "002d01bd984d4442a80843c2566f2071",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:46:55.446939+00:00",
+    "response": "Record the IP-200 serial number on form EQ-17. [pump.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:1:0:0",
+        "source": "pump.pdf",
+        "page": 1,
+        "quote": "Record the IP-200 serial number on form EQ-17."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 asset registration Record the IP-200 serial number on form EQ-17. The asset label belongs on the rear case, away from vents. The equipment store assigns the ward location before handover. Keep a copy of the acceptance record with the service history."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.2,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 8201.8
+  },
+  {
+    "id": "G02",
+    "question": "How long does the IP-200 warranty last?",
+    "reference": "24 months",
+    "source": "pump.pdf",
+    "page": 1,
+    "trace_id": "a1e6e3c7d9ff4b80b97f9c7587eaf76f",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:03.651574+00:00",
+    "response": "IP-200 warranty The IP-200 warranty lasts 24 months from acceptance. [pump.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:1:1:0",
+        "source": "pump.pdf",
+        "page": 1,
+        "quote": "IP-200 warranty The IP-200 warranty lasts 24 months from acceptance."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 warranty The IP-200 warranty lasts 24 months from acceptance. Send the purchase reference and serial number to procurement for a warranty check. The vendor supplies an authorization number before any warranty shipment."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 1412.4
+  },
+  {
+    "id": "G03",
+    "question": "How should the IP-200 be transported?",
+    "reference": "padded case",
+    "source": "pump.pdf",
+    "page": 1,
+    "trace_id": "d0b81d33c0cc4312b7fcf8826bd0d85f",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:05.065425+00:00",
+    "response": "Transport the IP-200 in a padded case with the pole clamp secured. Record the destination and receiving staff member on the transfer form. Inspect the exterior after delivery and report any new damage. [pump.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:1:2:0",
+        "source": "pump.pdf",
+        "page": 1,
+        "quote": "Transport the IP-200 in a padded case with the pole clamp secured. Record the destination and receiving staff member on the transfer form. Inspect the exterior after delivery and report any new damage."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 transport Transport the IP-200 in a padded case with the pole clamp secured. Record the destination and receiving staff member on the transfer form. Inspect the exterior after delivery and report any new damage. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 1737.9
+  },
+  {
+    "id": "G04",
+    "question": "What does IP-200 E17 indicate?",
+    "reference": "line blockage warning",
+    "source": "pump.pdf",
+    "page": 2,
+    "trace_id": "aa93055f20804c9790341ed4224c3d59",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:06.805557+00:00",
+    "response": "IP-200 occlusion alarm The IP-200 alarm code E17 means a line blockage warning. [pump.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:2:0:0",
+        "source": "pump.pdf",
+        "page": 2,
+        "quote": "IP-200 occlusion alarm The IP-200 alarm code E17 means a line blockage warning."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 occlusion alarm The IP-200 alarm code E17 means a line blockage warning. Record E17 in the service ticket with the time and asset ID. Notify clinical staff to follow their approved patient procedure. Biomedical staff inspect the device after it is made available for service."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 1741.2
+  },
+  {
+    "id": "G05",
+    "question": "What does IP-200 B04 indicate?",
+    "reference": "battery needs a technician check",
+    "source": "pump.pdf",
+    "page": 2,
+    "trace_id": "16812b91ab904fbca6f6794ea4929329",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:08.549173+00:00",
+    "response": "IP-200 alarm B04 indicates that the battery needs a technician check. [pump.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:2:1:0",
+        "source": "pump.pdf",
+        "page": 2,
+        "quote": "IP-200 alarm B04 indicates that the battery needs a technician check."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 battery warning The IP-200 alarm B04 indicates that the battery needs a technician check. Arrange a checked loan device through the equipment store. The service team records the battery test result in the maintenance log."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 1390.8
+  },
+  {
+    "id": "G06",
+    "question": "Which fault code records a blank IP-200 display?",
+    "reference": "DISP-2",
+    "source": "pump.pdf",
+    "page": 2,
+    "trace_id": "f850c6ca3c944922b5ad84b20372f110",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:09.941285+00:00",
+    "response": "IP-200 display fault A blank IP-200 display must be reported as DISP-2. [pump.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:2:2:0",
+        "source": "pump.pdf",
+        "page": 2,
+        "quote": "IP-200 display fault A blank IP-200 display must be reported as DISP-2."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 display fault A blank IP-200 display must be reported as DISP-2. The service desk assigns the fault to biomedical engineering. Keep the damaged unit labeled and unavailable until it passes its return check. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.3333333333333333,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 1386.6
+  },
+  {
+    "id": "G07",
+    "question": "Which form records exterior cleaning of the IP-200?",
+    "reference": "CL-8",
+    "source": "pump.pdf",
+    "page": 3,
+    "trace_id": "ceca570472e448499e73ddffb30919a6",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:11.330395+00:00",
+    "response": "Use the cleaning record CL-8 to document exterior cleaning of the IP-200. [pump.pdf, p. 3]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:3:0:0",
+        "source": "pump.pdf",
+        "page": 3,
+        "quote": "Use the cleaning record CL-8 to document exterior cleaning of the IP-200."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 cleaning record Use the cleaning record CL-8 to document exterior cleaning of the IP-200. The infection control team selects the approved process. Mark the date and staff initials before equipment is sent for technical service."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.2,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 1394.5
+  },
+  {
+    "id": "G08",
+    "question": "What is the IP-200 preventive maintenance interval?",
+    "reference": "six months",
+    "source": "pump.pdf",
+    "page": 3,
+    "trace_id": "f7008b920bf742b89c89f1c2bb23d350",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:12.726725+00:00",
+    "response": "I don't know from the available sources.",
+    "citations": [],
+    "refused": true,
+    "retrieved_contexts": [
+      "IP-200 maintenance interval The IP-200 preventive maintenance interval is six months. The planner books inspection before the due date. A technician checks the manufacturer service instructions and records results under the asset ID."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": false,
+    "latency_ms": 1331.3
+  },
+  {
+    "id": "G09",
+    "question": "Which form records IP-200 calibration?",
+    "reference": "CAL-12",
+    "source": "pump.pdf",
+    "page": 3,
+    "trace_id": "e1ef3b6a6a044841b6a36cf9a02784ce",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:14.060739+00:00",
+    "response": "IP-200 calibration record Calibration results for the IP-200 go on form CAL-12. [pump.pdf, p. 3]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:3:2:0",
+        "source": "pump.pdf",
+        "page": 3,
+        "quote": "IP-200 calibration record Calibration results for the IP-200 go on form CAL-12."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 calibration record Calibration results for the IP-200 go on form CAL-12. Include the reference instrument ID, test date and technician name. The biomedical lead checks the record before release from service. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.2,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 1438.0
+  },
+  {
+    "id": "G10",
+    "question": "How do I request an IP-200 loan?",
+    "reference": "LN-200",
+    "source": "pump.pdf",
+    "page": 4,
+    "trace_id": "066a1fe60f1f4c61913d1da2efeecd62",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:15.501309+00:00",
+    "response": "To request an IP-200 loan, submit request LN-200 to the equipment store. Include the asset ID being replaced and the expected return date. The store tracks the loan serial number separately from the faulty unit. [pump.pdf, p. 4]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:4:0:0",
+        "source": "pump.pdf",
+        "page": 4,
+        "quote": "To request an IP-200 loan, submit request LN-200 to the equipment store. Include the asset ID being replaced and the expected return date. The store tracks the loan serial number separately from the faulty unit."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 loan process To request an IP-200 loan, submit request LN-200 to the equipment store. Include the asset ID being replaced and the expected return date. The store tracks the loan serial number separately from the faulty unit."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.25,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 1546.9
+  },
+  {
+    "id": "G11",
+    "question": "Which release checklist does the IP-200 need after service?",
+    "reference": "RC-200",
+    "source": "pump.pdf",
+    "page": 4,
+    "trace_id": "3438ffedf32f404a8874866e116cb33e",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:17.049799+00:00",
+    "response": "IP-200 needs release checklist RC-200 signed by an authorized technician. [pump.pdf, p. 4]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:4:1:0",
+        "source": "pump.pdf",
+        "page": 4,
+        "quote": "IP-200 needs release checklist RC-200 signed by an authorized technician."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 return check After service, the IP-200 needs release checklist RC-200 signed by an authorized technician. Record the repair ticket and verification date. The equipment store updates availability only after the signed checklist arrives."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.2,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7555.0
+  },
+  {
+    "id": "G12",
+    "question": "What is the IP-200 pole clamp part number?",
+    "reference": "PC-22",
+    "source": "pump.pdf",
+    "page": 4,
+    "trace_id": "efb19d5cfcf14493ac2e3ee8e0a45318",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:24.607585+00:00",
+    "response": "IP-200 spare parts Order the IP-200 pole clamp using part PC-22. [pump.pdf, p. 4]",
+    "citations": [
+      {
+        "id": "f83f9eb0ad231af8:heading:4:2:0",
+        "source": "pump.pdf",
+        "page": 4,
+        "quote": "IP-200 spare parts Order the IP-200 pole clamp using part PC-22."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "IP-200 spare parts Order the IP-200 pole clamp using part PC-22. Procurement confirms the equipment model and vendor part before purchase. Record replaced parts in the repair history to preserve traceability. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7597.0
+  },
+  {
+    "id": "G13",
+    "question": "What information is required when submitting an equipment ticket?",
+    "reference": "asset ID, device model, location and observed symptoms",
+    "source": "service-policy.pdf",
+    "page": 1,
+    "trace_id": "cc1095cfa4df4307b41d6e32fefea306",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:32.206049+00:00",
+    "response": "Ticket submission Equipment tickets require the asset ID, device model, location and observed symptoms. Submit requests in the service portal. Avoid patient names and attach only information approved under the local privacy policy. [service-policy.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:1:0:0",
+        "source": "service-policy.pdf",
+        "page": 1,
+        "quote": "Ticket submission Equipment tickets require the asset ID, device model, location and observed symptoms. Submit requests in the service portal. Avoid patient names and attach only information approved under the local privacy policy."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Ticket submission Equipment tickets require the asset ID, device model, location and observed symptoms. Submit requests in the service portal. Avoid patient names and attach only information approved under the local privacy policy."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7588.2
+  },
+  {
+    "id": "G14",
+    "question": "How do I link a duplicate equipment ticket?",
+    "reference": "DUP-1",
+    "source": "service-policy.pdf",
+    "page": 1,
+    "trace_id": "e289718de9944bac96af1d484209890c",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:39.797348+00:00",
+    "response": "Ticket duplication Link a repeated equipment request to the original ticket using DUP-1. The service desk reviews both records before closure. Keep the original ticket active so repair updates remain in one history. [service-policy.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:1:1:0",
+        "source": "service-policy.pdf",
+        "page": 1,
+        "quote": "Ticket duplication Link a repeated equipment request to the original ticket using DUP-1. The service desk reviews both records before closure. Keep the original ticket active so repair updates remain in one history."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Ticket duplication Link a repeated equipment request to the original ticket using DUP-1. The service desk reviews both records before closure. Keep the original ticket active so repair updates remain in one history."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7477.5
+  },
+  {
+    "id": "G15",
+    "question": "When should a repair without an update be escalated?",
+    "reference": "48 hours",
+    "source": "service-policy.pdf",
+    "page": 1,
+    "trace_id": "cf677b08a073407a8fcb289e58c6446c",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:47.278049+00:00",
+    "response": "Service escalation A repair waiting more than 48 hours without an update is escalated to the service supervisor. [service-policy.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:1:2:0",
+        "source": "service-policy.pdf",
+        "page": 1,
+        "quote": "Service escalation A repair waiting more than 48 hours without an update is escalated to the service supervisor."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Service escalation A repair waiting more than 48 hours without an update is escalated to the service supervisor. Include the ticket number and operational impact. The supervisor records the next owner and an update time. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7386.4
+  },
+  {
+    "id": "G16",
+    "question": "What is the critical equipment acknowledgment target?",
+    "reference": "fifteen minute",
+    "source": "service-policy.pdf",
+    "page": 2,
+    "trace_id": "55039a9f183044998ddbc4bb67d9539c",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:47:54.665259+00:00",
+    "response": "Critical response The service policy assigns a fifteen minute acknowledgment target to critical equipment faults. [service-policy.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:2:0:0",
+        "source": "service-policy.pdf",
+        "page": 2,
+        "quote": "Critical response The service policy assigns a fifteen minute acknowledgment target to critical equipment faults."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Critical response The service policy assigns a fifteen minute acknowledgment target to critical equipment faults. Notify the service desk immediately using priority CRIT. Staff follow local safety procedures while the response team arranges support."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7562.9
+  },
+  {
+    "id": "G17",
+    "question": "What is the routine equipment acknowledgment target?",
+    "reference": "two working day",
+    "source": "service-policy.pdf",
+    "page": 2,
+    "trace_id": "e140445f957d448590ebdc2ed8ab0f90",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:48:02.230498+00:00",
+    "response": "Routine equipment requests have a two working day acknowledgment target. [service-policy.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:2:1:0",
+        "source": "service-policy.pdf",
+        "page": 2,
+        "quote": "Routine equipment requests have a two working day acknowledgment target."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Routine response Routine equipment requests have a two working day acknowledgment target. The service desk records priority ROUTINE. The assigned technician agrees an inspection time with the department."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7514.7
+  },
+  {
+    "id": "G18",
+    "question": "What is the after-hours equipment incident contact code?",
+    "reference": "DUTY-24",
+    "source": "service-policy.pdf",
+    "page": 2,
+    "trace_id": "11ed1ea527e64c9faff28f91812288a9",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:48:09.747137+00:00",
+    "response": "After-hours equipment incidents go through the duty supervisor using contact code DUTY-24. [service-policy.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:2:2:0",
+        "source": "service-policy.pdf",
+        "page": 2,
+        "quote": "After-hours equipment incidents go through the duty supervisor using contact code DUTY-24."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "After-hours contact After-hours equipment incidents go through the duty supervisor using contact code DUTY-24. Record the incident time and asset location. The supervisor assigns the response and links it to the equipment ticket. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7527.6
+  },
+  {
+    "id": "G19",
+    "question": "When are outstanding equipment loans reconciled?",
+    "reference": "every Friday",
+    "source": "service-policy.pdf",
+    "page": 3,
+    "trace_id": "210f962784cf4b20ad509d3f4a656535",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:48:17.277659+00:00",
+    "response": "The equipment store reconciles outstanding loans every Friday. [service-policy.pdf, p. 3]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:3:0:0",
+        "source": "service-policy.pdf",
+        "page": 3,
+        "quote": "The equipment store reconciles outstanding loans every Friday."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Loan tracking All loan equipment must have an outgoing serial number and an expected return date in the loan register. Use the device-specific loan form. The equipment store reconciles outstanding loans every Friday."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7400.1
+  },
+  {
+    "id": "G20",
+    "question": "Should a patient chart be attached to an equipment ticket?",
+    "reference": "Do not attach patient charts",
+    "source": "service-policy.pdf",
+    "page": 3,
+    "trace_id": "ee5a80899362436c8a74c571600042d2",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:48:24.680134+00:00",
+    "response": "Do not attach patient charts to equipment tickets. [service-policy.pdf, p. 3]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:3:1:0",
+        "source": "service-policy.pdf",
+        "page": 3,
+        "quote": "Do not attach patient charts to equipment tickets."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Privacy in service tickets Use an asset ID instead of a patient identifier in service requests. Do not attach patient charts to equipment tickets. The privacy officer reviews any accidental disclosure through incident form PR-2."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7426.2
+  },
+  {
+    "id": "G21",
+    "question": "Which cleaning status label is needed before technical handover?",
+    "reference": "CLEAN-1",
+    "source": "service-policy.pdf",
+    "page": 3,
+    "trace_id": "032c549f800d4d219231d9b008049820",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:48:32.109598+00:00",
+    "response": "Cleaning before service The department confirms cleaning status using label CLEAN-1 before technical handover. [service-policy.pdf, p. 3]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:3:2:0",
+        "source": "service-policy.pdf",
+        "page": 3,
+        "quote": "Cleaning before service The department confirms cleaning status using label CLEAN-1 before technical handover."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Cleaning before service The department confirms cleaning status using label CLEAN-1 before technical handover. If contamination is suspected, contact infection control. The technician records the label status before inspection. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7485.7
+  },
+  {
+    "id": "G22",
+    "question": "Who approves a repair quote above 5000 currency units?",
+    "reference": "biomedical lead",
+    "source": "service-policy.pdf",
+    "page": 4,
+    "trace_id": "80e37cfd7d374a509b30afbb9e1d6160",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:48:39.598250+00:00",
+    "response": "Repair approval Repairs costing more than 5000 currency units require the biomedical lead to approve the quote. Procurement checks the purchase order. The service desk keeps approval with the equipment ticket. [service-policy.pdf, p. 4]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:4:0:0",
+        "source": "service-policy.pdf",
+        "page": 4,
+        "quote": "Repair approval Repairs costing more than 5000 currency units require the biomedical lead to approve the quote. Procurement checks the purchase order. The service desk keeps approval with the equipment ticket."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Repair approval Repairs costing more than 5000 currency units require the biomedical lead to approve the quote. Procurement checks the purchase order. The service desk keeps approval with the equipment ticket."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7555.3
+  },
+  {
+    "id": "G23",
+    "question": "When should a recurring fault reopen the same ticket?",
+    "reference": "seven days",
+    "source": "service-policy.pdf",
+    "page": 4,
+    "trace_id": "344f6d521f804c86ae535a94874d4cec",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:48:47.156056+00:00",
+    "response": "Reopen the same ticket if the reported fault returns within seven days. [service-policy.pdf, p. 4]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:4:1:0",
+        "source": "service-policy.pdf",
+        "page": 4,
+        "quote": "Reopen the same ticket if the reported fault returns within seven days."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Service closure Close a repair ticket after the release check, department handover and maintenance log update are recorded. The service desk sends the department a closure note. Reopen the same ticket if the reported fault returns within seven days."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7498.7
+  },
+  {
+    "id": "G24",
+    "question": "Which form records used equipment battery disposal?",
+    "reference": "BAT-6",
+    "source": "service-policy.pdf",
+    "page": 4,
+    "trace_id": "455ea8cca7ab431f92ef2c84b33be575",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:48:54.657549+00:00",
+    "response": "Record the asset ID on disposal form BAT-6. [service-policy.pdf, p. 4]",
+    "citations": [
+      {
+        "id": "a8d0d5055d91eb86:heading:4:2:0",
+        "source": "service-policy.pdf",
+        "page": 4,
+        "quote": "Record the asset ID on disposal form BAT-6."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "Battery disposal Used equipment batteries go to the designated battery recycling bin. Record the asset ID on disposal form BAT-6. The facilities team collects the sealed container according to local waste procedures. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 1.0,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7508.2
+  },
+  {
+    "id": "G25",
+    "question": "What form is in the VT-500 acceptance pack?",
+    "reference": "EQ-51",
+    "source": "ventilator.pdf",
+    "page": 1,
+    "trace_id": "f7622ca4ea374a50b90bac4c1292b90d",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:49:02.168106+00:00",
+    "response": "The VT-500 acceptance pack contains form EQ-51, the serial number and the approved training record. [ventilator.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "2fcc6cc9253615e2:heading:1:0:0",
+        "source": "ventilator.pdf",
+        "page": 1,
+        "quote": "The VT-500 acceptance pack contains form EQ-51, the serial number and the approved training record."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "VT-500 acceptance The VT-500 acceptance pack contains form EQ-51, the serial number and the approved training record. The biomedical lead checks documentation before the device enters the inventory. File the acceptance date with the asset record."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.2,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7535.4
+  },
+  {
+    "id": "G26",
+    "question": "What is the VT-500 warranty length?",
+    "reference": "18 months",
+    "source": "ventilator.pdf",
+    "page": 1,
+    "trace_id": "01f14b4a5454480f863d818267d380b2",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:49:09.706801+00:00",
+    "response": "VT-500 warranty The VT-500 warranty is 18 months from acceptance. [ventilator.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "2fcc6cc9253615e2:heading:1:1:0",
+        "source": "ventilator.pdf",
+        "page": 1,
+        "quote": "VT-500 warranty The VT-500 warranty is 18 months from acceptance."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "VT-500 warranty The VT-500 warranty is 18 months from acceptance. Procurement checks contract coverage before contacting the vendor. Include the serial number and fault ticket when requesting a warranty assessment."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7406.7
+  },
+  {
+    "id": "G27",
+    "question": "Which form is used for VT-500 relocation?",
+    "reference": "MV-5",
+    "source": "ventilator.pdf",
+    "page": 1,
+    "trace_id": "80a46f8e6d234a7f9c4e482d9b3a241a",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:49:17.115739+00:00",
+    "response": "VT-500 relocation Book VT-500 relocation using form MV-5. [ventilator.pdf, p. 1]",
+    "citations": [
+      {
+        "id": "2fcc6cc9253615e2:heading:1:2:0",
+        "source": "ventilator.pdf",
+        "page": 1,
+        "quote": "VT-500 relocation Book VT-500 relocation using form MV-5."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "VT-500 relocation Book VT-500 relocation using form MV-5. The equipment store records origin, destination and responsible staff. An authorized technician completes the documented check after the move. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.2,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7435.6
+  },
+  {
+    "id": "G28",
+    "question": "How is a failed VT-500 startup self-test recorded?",
+    "reference": "ST-9",
+    "source": "ventilator.pdf",
+    "page": 2,
+    "trace_id": "2693d686490546c2a96fe55bdad0c4dd",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:49:24.553819+00:00",
+    "response": "A failed VT-500 startup self-test is recorded as ST-9. [ventilator.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "2fcc6cc9253615e2:heading:2:0:0",
+        "source": "ventilator.pdf",
+        "page": 2,
+        "quote": "A failed VT-500 startup self-test is recorded as ST-9."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "VT-500 self-test failure A failed VT-500 startup self-test is recorded as ST-9. Label the device unavailable and ask the equipment store for a checked replacement. Biomedical staff investigate the fault using the approved service documentation."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.3333333333333333,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7499.0
+  },
+  {
+    "id": "G29",
+    "question": "What does the VT-500 P21 code identify?",
+    "reference": "pressure alarm",
+    "source": "ventilator.pdf",
+    "page": 2,
+    "trace_id": "25a4944bcc5e4da093693435a9a96e07",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:49:32.056611+00:00",
+    "response": "VT-500 code P21 identifies a pressure alarm report. [ventilator.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "2fcc6cc9253615e2:heading:2:1:0",
+        "source": "ventilator.pdf",
+        "page": 2,
+        "quote": "VT-500 code P21 identifies a pressure alarm report."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "VT-500 pressure alarm The VT-500 code P21 identifies a pressure alarm report. Notify clinical staff and record the code and time in the service ticket. Only authorized staff follow the approved response procedure for the situation."
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7284.3
+  },
+  {
+    "id": "G30",
+    "question": "Which service group receives VT-500 PM-7 faults?",
+    "reference": "electrical service group",
+    "source": "ventilator.pdf",
+    "page": 2,
+    "trace_id": "d86e86f37a404029a20a1d11d5f573d9",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:49:39.343094+00:00",
+    "response": "Route PM-7 tickets to the electrical service group. [ventilator.pdf, p. 2]",
+    "citations": [
+      {
+        "id": "2fcc6cc9253615e2:heading:2:2:0",
+        "source": "ventilator.pdf",
+        "page": 2,
+        "quote": "Route PM-7 tickets to the electrical service group."
+      }
+    ],
+    "refused": false,
+    "retrieved_contexts": [
+      "VT-500 power module The VT-500 power module fault is identified as PM-7. Route PM-7 tickets to the electrical service group. Keep the asset unavailable until an authorized technician completes the release documentation. Reference Details Revision date 03 December 2026"
+    ],
+    "retrieval_hit_at_3": true,
+    "context_precision_before": 0.5,
+    "context_precision_after": 1.0,
+    "citation_hit": true,
+    "latency_ms": 7228.5
+  }
+]

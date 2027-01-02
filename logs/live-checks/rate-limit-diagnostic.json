@@ -1,0 +1,6 @@
+{
+  "error_type": "RateLimitError",
+  "http_status": 429,
+  "code": "rate_limit_exceeded",
+  "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `[ORGANIZATION]` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+}

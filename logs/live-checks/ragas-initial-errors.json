@@ -1,0 +1,23 @@
+[
+  {
+    "id": "G01",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:50:26.273972+00:00",
+    "error_type": "BadRequestError",
+    "http_status": 400
+  },
+  {
+    "id": "G02",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:50:36.668211+00:00",
+    "error_type": "BadRequestError",
+    "http_status": 400
+  },
+  {
+    "id": "G03",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2027-01-02T08:50:48.678498+00:00",
+    "error_type": "BadRequestError",
+    "http_status": 400
+  }
+]

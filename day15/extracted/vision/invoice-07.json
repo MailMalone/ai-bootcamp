@@ -1,0 +1,29 @@
+{
+  "file": "invoice-07.pdf",
+  "method": "vision",
+  "invoice": {
+    "invoice_id": "INV-2026-007",
+    "invoice_date": "2026-12-07",
+    "supplier_name": "Equipment Supplies 07",
+    "supplier_gstin": "29ABCDE1234F1Z5",
+    "supplier_state": "29",
+    "place_of_supply": "29",
+    "items": [
+      {
+        "description": "Equipment service kit",
+        "quantity": "2",
+        "unit_price": "937.5",
+        "line_total": "1875"
+      }
+    ],
+    "taxable_value": "1875",
+    "gst_rate": "12",
+    "cgst": "112.5",
+    "sgst": "112.5",
+    "igst": "0",
+    "grand_total": "2100"
+  },
+  "confidence": 1.0,
+  "status": "validated",
+  "issues": []
+}

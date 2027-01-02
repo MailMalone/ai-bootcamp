@@ -17,4 +17,23 @@ These are scripted planner/tool-protocol tests running the real LangGraph state 
 
 The approved, denied and missing-ticket cases all pause on a real graph interrupt before exposing ticket data. The tests resume with a simulated human decision. The step-cap case deliberately requests another call until the cap produces a clarification response.
 
-Live tool selection and answer quality remain unverified without GROQ_API_KEY. Run `uv run --extra agent -m ai_bootcamp.agent "What is the status of T-001?"` to try it interactively.
+These original rows are scripted checks; a separate live Groq run has subsequently passed all ten conversations below. Run `uv run --extra agent -m ai_bootcamp.agent "What is the status of T-001?"` to try it interactively.
+
+<!-- LIVE_VALIDATION -->
+## Live validation — 02 January 2027
+
+Live model conversations used real tools and programmatic fixture approval decisions.
+
+| Case | Result | Trace |
+| --- | --- | --- |
+| addition | PASS | agent → tool:calculator → agent |
+| precedence | PASS | agent → tool:calculator → agent |
+| decimal | PASS | agent → tool:calculator → agent |
+| division-zero | PASS | agent → tool:calculator → agent |
+| ticket-approved | PASS | agent → tool:ticket_lookup → agent |
+| ticket-denied | PASS | agent → tool:ticket_lookup → agent |
+| ticket-missing | PASS | agent → tool:ticket_lookup → agent |
+| rag-warranty | PASS | agent → tool:rag_search → agent |
+| rag-alarm | PASS | agent → tool:rag_search → agent |
+| ambiguous | PASS | agent |
+<!-- /LIVE_VALIDATION -->
